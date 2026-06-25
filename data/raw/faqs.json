@@ -1,0 +1,114 @@
+[
+  {
+    "faq_key": "price",
+    "category": "general",
+    "question": "What is the price of the course?",
+    "answer_type": "dynamic_lookup",
+    "note": "Resolved via courses/crash_courses/stairs pricing fields based on selected course."
+  },
+  {
+    "faq_key": "duration",
+    "category": "general",
+    "question": "What is the duration of the course?",
+    "answer_type": "dynamic_lookup",
+    "note": "Resolved via tier_defaults.duration.display_text for selected course."
+  },
+  {
+    "faq_key": "instructor",
+    "category": "general",
+    "question": "Who would teach the course?",
+    "answer_type": "dynamic_lookup",
+    "note": "Resolved via mentors collection filtered by subject."
+  },
+  {
+    "faq_key": "access_after_duration",
+    "category": "general",
+    "question": "Whether I will be able to access the course after the duration?",
+    "answer": "Yes — every enrollment includes full Live + Recording access for the course duration, plus an equivalent additional duration of recordings for revision (see Combo Discount Rule 1)."
+  },
+  {
+    "faq_key": "modules_list",
+    "category": "general",
+    "question": "What are all the modules?",
+    "answer_type": "dynamic_lookup",
+    "note": "Return only module names (titles) for the selected course."
+  },
+  {
+    "faq_key": "module_explanation",
+    "category": "general",
+    "question": "Can you explain the modules in detail?",
+    "answer": "For detailed module explanations, please contact us directly.",
+    "related_data": {
+      "redirect_to": "contact"
+    }
+  },
+  {
+    "faq_key": "certification",
+    "category": "certification",
+    "question": "Is it certified?",
+    "answer": "Yes — government-recognised certification across all courses.",
+    "related_data": {
+      "redirect_to": "institute_info.accreditations"
+    }
+  },
+  {
+    "faq_key": "recommendation",
+    "category": "general",
+    "question": "Can you recommend a course based on my interests?",
+    "answer_type": "dynamic_lookup",
+    "note": "Resolved via conversation intent/category tracking."
+  },
+  {
+    "faq_key": "popular_courses",
+    "category": "general",
+    "question": "What are the popular astrology courses?",
+    "answer_type": "dynamic_lookup",
+    "note": "Return list of all 13 core subjects (the 21 pillars umbrella)."
+  },
+  {
+    "faq_key": "stair_courses",
+    "category": "general",
+    "question": "What courses are in the 6 Stairs (levels)?",
+    "answer_type": "dynamic_lookup",
+    "note": "Return all docs from stairs collection."
+  },
+  {
+    "faq_key": "registration_fee",
+    "category": "general",
+    "question": "How much is the registration fee?",
+    "answer": "For exact registration fee details, please contact us.",
+    "related_data": {
+      "redirect_to": "contact"
+    }
+  },
+  {
+    "faq_key": "why_choose_us",
+    "category": "general",
+    "question": "Why should I choose AstroBharat AI?",
+    "answer_type": "dynamic_lookup",
+    "note": "Resolved via institute_info (stats, AI platform, placement, accreditations)."
+  },
+  {
+    "faq_key": "contact_details",
+    "category": "general",
+    "question": "Can I get the contact details?",
+    "answer_type": "dynamic_lookup",
+    "note": "Resolved via institute_info.contact."
+  },
+  {
+    "faq_key": "facilities",
+    "category": "general",
+    "question": "What facilities will I get after the course?",
+    "answer_type": "dynamic_lookup",
+    "note": "Resolved via institute_info.facilities_after_course."
+  },
+  {
+    "faq_key": "how_to_enroll",
+    "category": "general",
+    "question": "How to register or enroll in the course?",
+    "answer": "To enroll, please contact us directly or visit our website's enrollment page.",
+    "related_data": {
+      "redirect_to": "contact"
+    }
+  }
+]

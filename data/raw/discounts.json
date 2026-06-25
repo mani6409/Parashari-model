@@ -1,0 +1,24 @@
+{
+  "discount_key": "combo_discount",
+  "title": "Combo Discount",
+  "rules": [
+    {
+      "rule_no": 1,
+      "description": "Enroll in any course and receive full Live + Recording Access for the course duration, PLUS an equivalent additional duration of recording access for revision.",
+      "example": "A 4-week Crash Course gives you 4 weeks Live & Rec, plus 4 extra weeks of recordings!"
+    },
+    {
+      "rule_no": 2,
+      "description": "Enroll in 2 or more courses and unlock special combo pricing with savings of up to ₹12,000.",
+      "note": "Bundle details and offers are available — contact us or visit our website to discover the best package."
+    },
+    {
+      "rule_no": 3,
+      "description": "Buy Grand Master Course: Get ALL 6 Stairs FREE.",
+      "total_free_value": 34999,
+      "additional_value": 18000,
+      "total_value": 52999,
+      "offer_price": 24999
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "past-life-regression-theory-plrt-crash",
+    "name": "Past Life Regression Theory (PLRT)",
+    "order": 1,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Basic Introduction to PLRT",
+        "description": "Explores the core concepts of rebirth, karma, and the subconscious mind, detailing how past life memories are accessed through hypnosis and structured session preparation."
+      },
+      {
+        "module_no": 2,
+        "title": "Application and Practice of PLRT",
+        "description": "Explores the therapeutic benefits, ethical risks, and professional client-handling strategies, detailing hands-on regression practice and real-world case study analysis."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "bhoomi-vastu-site-energetics-prasada-vastu-architectural-integration-crash",
+    "name": "Bhoomi Vastu (Site Energetics) & Prasada Vastu (Architectural Integration )",
+    "order": 2,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Basics of Vastu and Land Energy",
+        "description": "Explores the history and science of Vastu, detailing how the five elements (Panch Tatva), directions, and core principles of land energy influence your living and working spaces."
+      },
+      {
+        "module_no": 2,
+        "title": "Building Vastu and Practical Applications",
+        "description": "Explores construction principles and the Vastu Purusha Mandala, detailing the strategic placement of the main entrance, kitchen, bedroom, and prayer room."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "modern-western-palmistry-crash",
+    "name": "Modern Western Palmistry.",
+    "order": 3,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Palmistry",
+        "description": "Explores the core structure, shapes, and types of hands, detailing how major lines, minor lines, mounts, and unique palm signs reveal foundational personality traits."
+      },
+      {
+        "module_no": 2,
+        "title": "Application and Analysis of Palmistry",
+        "description": "Explores practical finger and nail analysis, detailing how to interpret career, health, and financial indications while maintaining professional ethics and consultation precautions."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "mobile-numerology-crash",
+    "name": "Mobile Numerology",
+    "order": 4,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Mobile Numerology and Number Analysis Explores the basic principles and history of mobile numerology, detailing how the calculations of birth, destiny, and numbers 1 to 9 influence personal energy patterns.",
+        "description": ""
+      },
+      {
+        "module_no": 2,
+        "title": "Use of Mobile Numbers, Remedies, and Practical Guide Explores customized number selection for careers and branding, detailing defect correction remedies, professional precautions, and real-world case study analysis.",
+        "description": ""
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "face-reading-western-physiognomy-character-analysis-crash",
+    "name": "(Face Reading) Western Physiognomy (Character Analysis)",
+    "order": 5,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Face Reading and Facial Analysis",
+        "description": "Explores the basic principles and history of face reading, detailing how face shapes, facial features, and the five elements reveal a person's core psychology and facial energy."
+      },
+      {
+        "module_no": 2,
+        "title": "Personality, Practical Applications, and Professional Growth Explores behavior analysis and the role of physiognomy in career, marriage, and business, detailing ethical rules, client handling, and professional report preparation.",
+        "description": ""
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "financial-astrology-artha-crash",
+    "name": "Financial Astrology (Artha)",
+    "order": 6,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Financial Astrology and Wealth Analysis Explores wealth indications, core houses, and major planetary combinations (Dhan Yogas), detailing how planet influences and specific birth chart indicators signal financial potential and expenses.",
+        "description": ""
+      },
+      {
+        "module_no": 2,
+        "title": "Investment, Remedies, and Financial Growth Explores asset investments, transits (Gochar), and planetary periods (Dasha), detailing practical astrological remedies, Vastu alignments, and modern digital career planning for financial growth.",
+        "description": ""
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "lal-kitab-basics-crash",
+    "name": "Lal Kitab Basics",
+    "order": 7,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Lal Kitab and Kundli Analysis",
+        "description": "Explores the history, core principles, and 12 houses of the Lal Kitab horoscope, detailing how sleeping or active planets influence auspicious and inauspicious planetary defects."
+      },
+      {
+        "module_no": 2,
+        "title": "Remedies, Rules, and Practical Applications",
+        "description": "Explores planet-wise traditional remedies (Totke) for wealth, health, and career, detailing everyday rules for luck optimization, correct precaution selection, and modern application."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "medical-astrology-crash",
+    "name": "Medical Astrology",
+    "order": 8,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Medical Astrology and Health Analysis Explores the connection between Ayurveda and astrology, detailing how zodiac signs, houses, and planetary combinations indicate health conditions and potential diseases within a birth chart.",
+        "description": ""
+      },
+      {
+        "module_no": 2,
+        "title": "Disease Timing, Remedies, and Practical Applications",
+        "description": "Explores the timing of health issues through planetary periods (Dasha) and transits, detailing traditional remedies, lifestyle adjustments, and practical case study analysis."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "the-bnn-intensive-a-14-day-mastery-of-bhrigu-nandi-nadi-crash",
+    "name": "The BNN Intensive: A 14-Day Mastery of Bhrigu Nandi Nadi.",
+    "order": 9,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of BNN and Core Techniques",
+        "description": "Explores the basic rules, history, and planetary principles of Bhrigu Nandi Nadi, detailing how planetary conjunctions, strength, and chain theory influence birth chart analysis."
+      },
+      {
+        "module_no": 2,
+        "title": "Prediction and Advanced Applications",
+        "description": "Explores advanced event timing techniques and consultation workflows for career, wealth, and marriage, detailing practical astrological remedies and real-world example horoscopes."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "modern-career-astrology-crash",
+    "name": "Modern Career Astrology",
+    "order": 10,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Career Astrology",
+        "description": "Explores the birth chart, career houses, and planetary combinations, detailing how zodiac signs, career yogas, and planetary periods (Dasha) help identify modern professions and timing for success."
+      },
+      {
+        "module_no": 2,
+        "title": "Career Success Guidance",
+        "description": "Explores professional choice validation and remedial chart measures, detailing practical goal setting, interview networking, and skill development strategies to overcome workplace problems."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "business-numerology-crash",
+    "name": "Business Numerology",
+    "order": 11,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Business Numerology",
+        "description": "Explores the energy of numbers and major numerology systems, detailing how business names, brand identities, launch dates, and financial numbers influence corporate success."
+      },
+      {
+        "module_no": 2,
+        "title": "Practical Applications and Growth",
+        "description": "Explores startup planning and partnership compatibility, detailing target marketing strategies, number corrections, and business remedies through real-world expert case studies."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vedic-numerology-crash",
+    "name": "Vedic Numerology",
+    "order": 12,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundations of Numerology",
+        "description": "Explores the core differences between Vedic and Western systems, detailing how psychic numbers, destiny numbers, planet compatibility charts, and the vibrations of numbers 1 to 9 map out a person's life purpose."
+      },
+      {
+        "module_no": 2,
+        "title": "Practical Analysis & Remedies",
+        "description": "Explores birth date profiling using the Vedic Grid (Lo Shu Grid), detailing correct name spelling selection, number-based career guidance, personal year predictions, and balancing mantras or remedies."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "nadi-jyotish-crash",
+    "name": "Nadi Jyotish",
+    "order": 13,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Fundamentals of Nadi Astrology",
+        "description": "Explores the ancient history, scriptures, and palm leaf manuscripts of Nadi reading, detailing how thumb impressions and specific prediction areas map out key life events without complex math."
+      },
+      {
+        "module_no": 2,
+        "title": "Applications of Nadi Astrology",
+        "description": "Explores spiritual karma theory and modern adaptions of the system, detailing traditional remedies like mantras, donations, and gemstones alongside practical consultation precautions."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "healing-crash",
+    "name": "Healing",
+    "order": 14,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Fundamentals of Healing",
+        "description": "Explores the core concepts of energy and the aura system, detailing how chakras, major healing methods, and direct chakra balancing influence the energy body."
+      },
+      {
+        "module_no": 2,
+        "title": "Application and Practice of Healing",
+        "description": "Explores emotional, physical, and spiritual wellness routines, detailing the use of specialized healing tools, advanced techniques, and professional safety precautions."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "feng-shui-crash",
+    "name": "Feng Shui",
+    "order": 15,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Fundamentals of Feng Shui (Qi & Five Elements)",
+        "description": "Explores the life-force basics of Qi, clutter clearing, and Yin-Yang balance, detailing how the practical balancing of Wood, Fire, Earth, Metal, and Water harmonizes active energies in your space."
+      },
+      {
+        "module_no": 2,
+        "title": "Bagua Map & Practical Placement",
+        "description": "Explores optimal room layouts and the commanding positions for furniture, detailing how the nine life areas of the Bagua Map and simple energy cures transform your home or office."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "jaimini-jyotishi-crash",
+    "name": "Jaimini Jyotishi",
+    "order": 16,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Foundation of Jaimini Astrology",
+        "description": "Explores the fundamental principles and the Karaka (significator) system, detailing how Arudha concepts, planetary aspects, and the Jaimini Dasha system map out marriage, career, and wealth analysis."
+      },
+      {
+        "module_no": 2,
+        "title": "Advanced and Practical Jaimini Astrology",
+        "description": "Explores health and spiritual analysis through advanced prediction techniques, detailing practical chart analysis, AI astrology applications, and real-world ethical case studies."
+      }
+    ],
+    "is_active": true
+  }
+]

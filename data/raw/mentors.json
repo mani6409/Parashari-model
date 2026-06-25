@@ -1,0 +1,319 @@
+[
+  {
+    "s_no": 1,
+    "name": "Pawan Parmar",
+    "subjects": [
+      "Academic Head",
+      "BNN Advance"
+    ]
+  },
+  {
+    "s_no": 2,
+    "name": "Anjali Tandon",
+    "subjects": [
+      "KP Astrology"
+    ]
+  },
+  {
+    "s_no": 3,
+    "name": "Anvesh Joshi",
+    "subjects": [
+      "Vedic Numerology",
+      "BNN Basic"
+    ]
+  },
+  {
+    "s_no": 4,
+    "name": "Manisha Rani",
+    "subjects": [
+      "Vedic Numerology",
+      "Tarot"
+    ]
+  },
+  {
+    "s_no": 5,
+    "name": "Mukesh Sawarkar",
+    "subjects": [
+      "Vedic Jyotish"
+    ]
+  },
+  {
+    "s_no": 6,
+    "name": "Sudhir Shandilya",
+    "subjects": [
+      "Vedic Astrology and BNN Astrology"
+    ]
+  },
+  {
+    "s_no": 7,
+    "name": "Sunita Singh",
+    "subjects": [
+      "KP",
+      "Lal Kitab"
+    ]
+  },
+  {
+    "s_no": 8,
+    "name": "Sushma Bharti",
+    "subjects": [
+      "Medical Astrology (Vedic)"
+    ]
+  },
+  {
+    "s_no": 9,
+    "name": "Shila Shah",
+    "subjects": [
+      "Tarot",
+      "Prashna Kundli"
+    ]
+  },
+  {
+    "s_no": 10,
+    "name": "Puja Sharma",
+    "subjects": [
+      "Vedic",
+      "Gemini"
+    ]
+  },
+  {
+    "s_no": 11,
+    "name": "Bhavna Shah",
+    "subjects": [
+      "Vedic Astrology",
+      "KP"
+    ]
+  },
+  {
+    "s_no": 12,
+    "name": "Manoj Kumar Singh",
+    "subjects": [
+      "Palmistry Astrology",
+      "BNN"
+    ]
+  },
+  {
+    "s_no": 13,
+    "name": "Purvi Bhatt",
+    "subjects": [
+      "Vedic Astrology",
+      "Jaimini"
+    ]
+  },
+  {
+    "s_no": 14,
+    "name": "Namrata Jain",
+    "subjects": [
+      "Nakshatra",
+      "Chakra Balancing"
+    ]
+  },
+  {
+    "s_no": 15,
+    "name": "Saroj Jhawar",
+    "subjects": [
+      "Master Vedic Vastu",
+      "Tarot"
+    ]
+  },
+  {
+    "s_no": 16,
+    "name": "Deepa Chandwani",
+    "subjects": [
+      "Vedic Astrology",
+      "Lal Kitab"
+    ]
+  },
+  {
+    "s_no": 17,
+    "name": "Madhusudhan",
+    "subjects": [
+      "BNN",
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 18,
+    "name": "Suchita Agrawal",
+    "subjects": [
+      "Vedic Astrology",
+      "Vedic Numerology"
+    ]
+  },
+  {
+    "s_no": 19,
+    "name": "Neelam Singh",
+    "subjects": [
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 20,
+    "name": "Ruchi Gupta",
+    "subjects": [
+      "Vastu",
+      "Numerology"
+    ]
+  },
+  {
+    "s_no": 21,
+    "name": "Priyanka Chawla",
+    "subjects": [
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 22,
+    "name": "Garima Bhanot",
+    "subjects": [
+      "Financial Numerology",
+      "BNN"
+    ]
+  },
+  {
+    "s_no": 23,
+    "name": "Dr. Mukesh Kumar Mishra",
+    "subjects": [
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 24,
+    "name": "Gagan Srivastava",
+    "subjects": [
+      "Vedic Vastu",
+      "BNN"
+    ]
+  },
+  {
+    "s_no": 25,
+    "name": "Yogesh Ji",
+    "subjects": [
+      "Vedic (Medical Astrology",
+      "Nakshatra)",
+      "BNN"
+    ]
+  },
+  {
+    "s_no": 26,
+    "name": "Gauri",
+    "subjects": [
+      "Crystal Healing"
+    ]
+  },
+  {
+    "s_no": 27,
+    "name": "Meghana Upadhye",
+    "subjects": [
+      "Nakshatra Navtara",
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 28,
+    "name": "Jasmin",
+    "subjects": [
+      "Palmistry",
+      "Tarot"
+    ]
+  },
+  {
+    "s_no": 29,
+    "name": "Shreyansh",
+    "subjects": [
+      "Tarot"
+    ]
+  },
+  {
+    "s_no": 30,
+    "name": "Neha",
+    "subjects": [
+      "Tarot"
+    ]
+  },
+  {
+    "s_no": 31,
+    "name": "Someth",
+    "subjects": [
+      "Meditation",
+      "Chakra Balancing"
+    ]
+  },
+  {
+    "s_no": 32,
+    "name": "Gayatri Khasa",
+    "subjects": [
+      "Lal Kitab",
+      "KP"
+    ]
+  },
+  {
+    "s_no": 33,
+    "name": "Vandana Pandey",
+    "subjects": [
+      "Tarot"
+    ]
+  },
+  {
+    "s_no": 34,
+    "name": "Payal Arora",
+    "subjects": [
+      "BNN",
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 35,
+    "name": "R. S. Parmar",
+    "subjects": [
+      "Vedic Astrology",
+      "Palmistry"
+    ]
+  },
+  {
+    "s_no": 36,
+    "name": "Harindra Vishwakarma",
+    "subjects": [
+      "KP",
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 37,
+    "name": "Gayatri Mishra",
+    "subjects": [
+      "Tarot",
+      "Numerology"
+    ]
+  },
+  {
+    "s_no": 38,
+    "name": "Ritu Kumari",
+    "subjects": [
+      "Vastu",
+      "Astro Vastu"
+    ]
+  },
+  {
+    "s_no": 39,
+    "name": "Sanjay Kumar Verma",
+    "subjects": [
+      "Vedic Astrology"
+    ]
+  },
+  {
+    "s_no": 40,
+    "name": "Rashmi Ranjit",
+    "subjects": [
+      "Tarot",
+      "Numerology"
+    ]
+  },
+  {
+    "s_no": 41,
+    "name": "Monali N. Bhandge",
+    "subjects": [
+      "Vedic Astrology",
+      "BNN"
+    ]
+  }
+]

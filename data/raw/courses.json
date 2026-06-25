@@ -1,0 +1,2212 @@
+[
+  {
+    "slug": "numerology-diploma",
+    "subject_key": "numerology",
+    "tier": "diploma",
+    "name": "Numerology (Pythagorean & Chaldean)",
+    "order": 1,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Numeric Vibrations",
+        "description": "Fundamentals of Numbers and Vibrations An introduction to the symbolism of single digits (1–9), the high-frequency Master Numbers (11, 22, 33), and the foundational vibrations of the Pythagorean and Chaldean systems."
+      },
+      {
+        "module_no": 2,
+        "title": "Core Charting",
+        "description": "Calculating the Core Numerology Chart Step-by-step methodology for calculating the four core numbers: Life Path (Birth Date), Destiny (Full Name), Soul Urge (Vowels), and Personality (Consonants)."
+      },
+      {
+        "module_no": 3,
+        "title": "Predictive Cycles",
+        "description": "Predictive Numerology and Life Cycles Techniques for forecasting future trends using Personal Years, Months, and Days, alongside the calculation of Pinnacle Cycles and Challenges for long-term planning."
+      },
+      {
+        "module_no": 4,
+        "title": "Applied Consulting",
+        "description": "Advanced Application and Consulting Practical application of Name Correction Science, Business Numerology (for brand success), and Compatibility Analysis for personal and professional relationships."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vedic-astrology-diploma",
+    "subject_key": "vedic-astrology",
+    "tier": "diploma",
+    "name": "Vedic Astrology (Jyotish)",
+    "order": 2,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Cosmic Mechanics",
+        "description": "Fundamentals of Astronomy and Astrology An introduction to the cosmic mechanics of Jyotish, covering Grahas (Planets), Rashis (Zodiac Signs), and the twelve Bhavas (Houses)."
+      },
+      {
+        "module_no": 2,
+        "title": "Planetary Dynamics",
+        "description": "Planetary Dynamics and Strengths An advanced study of Shadbala (the six-fold planetary strength) and the classification of planets as Functional Benefices or Malefices based on specific Ascendants."
+      },
+      {
+        "module_no": 3,
+        "title": "Temporal Timing",
+        "description": "Temporal Analysis and Timing of Events Mastering the Vimshottari Dasha system for life-cycle sequencing and utilizing Gochar (Transits) to pinpoint the exact timing of significant life events."
+      },
+      {
+        "module_no": 4,
+        "title": "Chart Synthesis Chart Synthesis and Practical Application Comprehensive analysis of the birth chart for specific life areas—including Career, Marriage, and Health—along with the implementation of Basic Remedial Measures.",
+        "description": ""
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "kp-astrology-diploma",
+    "subject_key": "kp-astrology",
+    "tier": "diploma",
+    "name": "KP Astrology (Krishnamurti Padhdhati)",
+    "order": 3,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Sub-Lords & Placidus",
+        "description": "Explains the core KP discovery: dividing stars into Sub-Lords for precision, using the Placidus system for exact house boundaries."
+      },
+      {
+        "module_no": 2,
+        "title": "Star Lords & Interlinks",
+        "description": "Analyses how Star Lords dictate planetary results and how Cuspal Interlinks connect different houses to reveal specific life promises."
+      },
+      {
+        "module_no": 3,
+        "title": "Ruling Planets & Horary",
+        "description": "Teaches Ruling Planets for real-time guidance and Prashna (Horary) to answer specific questions based on a number (1–249)."
+      },
+      {
+        "module_no": 4,
+        "title": "4-Step Theory & Timing",
+        "description": "Mastering the 4-Step Theory to predict the exact timing of events through \"Dasha\" periods and analysing real-world professional cases."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "gemstone-science-diploma",
+    "subject_key": "gemstone-science",
+    "tier": "diploma",
+    "name": "Gemstone Science (Ratna Vigyan)",
+    "order": 4,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Mineralogy & Identification",
+        "description": "Focuses on distinguishing natural gems from synthetics and simulants by studying crystal structures, chemical compositions, and specific physical properties."
+      },
+      {
+        "module_no": 2,
+        "title": "Planetary Correspondence",
+        "description": "Explores the relationship between the Navaratnas (nine primary gems) and Uparatnas (substitutes), linking each stone to its respective celestial body."
+      },
+      {
+        "module_no": 3,
+        "title": "Selection Criteria",
+        "description": "Covers technical requirements for effectiveness, including the correct carat weight, clarity standards, appropriate setting metals, and specific finger placement rules."
+      },
+      {
+        "module_no": 4,
+        "title": "Rituals & Therapeutics",
+        "description": "Details the spiritual processes of Shuddhi (purification) and Pran-Pratishtha (energizing), while exploring the physiological and psychological therapeutic effects of gemstones."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vastu-shastra-diploma",
+    "subject_key": "vastu-shastra",
+    "tier": "diploma",
+    "name": "Vastu Shastra",
+    "order": 5,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "The Five Elements & Mandala",
+        "description": "Explores the Pancha Bhootas and the Vastu Purusha Mandala, aligning human structures with cosmic energy and the sacred grid."
+      },
+      {
+        "module_no": 2,
+        "title": "Directional Analysis",
+        "description": "Mastering the placement of the kitchen (Agni), bedrooms (Nairutya), and entrances to harmonize household energy flow and ensure resident well-being."
+      },
+      {
+        "module_no": 3,
+        "title": "Commercial Vastu",
+        "description": "Strategic spatial planning for offices, factories, and retail, focusing on productivity, financial growth, and the optimal flow of customers."
+      },
+      {
+        "module_no": 4,
+        "title": "Remedial Vastu",
+        "description": "Learning non-invasive corrections using colours, pyramids, and sacred symbols to balance energy flaws (Vastu Doshas) without requiring structural demolition."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "lal-kitab-diploma",
+    "subject_key": "lal-kitab",
+    "tier": "diploma",
+    "name": "Lal Kitab",
+    "order": 6,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Lal Kitab Grammar",
+        "description": "A unique system mapping palmistry lines to the horoscope, treating houses as fixed signs regardless of the rising ascendant."
+      },
+      {
+        "module_no": 2,
+        "title": "Aspects & Planetary States",
+        "description": "Redefines planetary aspects and identifies \"Blind\" (Andha Teva) or \"Dormant\" (Soya) planets that fail to manifest their natural results."
+      },
+      {
+        "module_no": 3,
+        "title": "Debts & Kayam Planets",
+        "description": "Analyzes ancestral curses through Pitra Rin (karmic debts) and identifies \"Kayam\" planets—those standing firm and unaffected by malefic influences."
+      },
+      {
+        "module_no": 4,
+        "title": "The Art of Remedies",
+        "description": "Focuses on Upay (remedies) using logic and precautions, emphasizing practical actions like donations or flow of items in water."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "face-reading-diploma",
+    "subject_key": "face-reading",
+    "tier": "diploma",
+    "name": "Face Reading (Physiognomy)",
+    "order": 7,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Zones & Bone Structure",
+        "description": "Analyzes the Three Worlds—Upper (Mental), Middle (Practical), and Lower (Emotional)—to determine a person's dominant life approach and character."
+      },
+      {
+        "module_no": 2,
+        "title": "Feature Analysis",
+        "description": "Decodes personality traits through specific features, interpreting the eyes for spirit, nose for wealth, and ears for longevity and wisdom."
+      },
+      {
+        "module_no": 3,
+        "title": "Expressions & Lines",
+        "description": "Interprets micro-expressions and facial lines (Fa-Ling) to assess current stress levels, physical health, and an individual’s hidden wealth potential."
+      },
+      {
+        "module_no": 4,
+        "title": "Holistic Synthesis",
+        "description": "Combines all features to predict future trends and life cycles, observing how facial changes reflect shifting destiny and internal growth."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "reiki-healing-diploma",
+    "subject_key": "reiki-healing",
+    "tier": "diploma",
+    "name": "Reiki Healing",
+    "order": 8,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Level 1 (Shoden)",
+        "description": "Covers Reiki history, foundational self-healing techniques, and the 24 hand positions to channel life-force energy for physical and emotional wellness."
+      },
+      {
+        "module_no": 2,
+        "title": "Level 2 (Okuden)",
+        "description": "Introduces sacred symbols for power, harmony, and distant healing, alongside advanced techniques for deep mental and emotional subconscious cleansing."
+      },
+      {
+        "module_no": 3,
+        "title": "Anatomy & Endocrine",
+        "description": "Explores the Chakra system's alignment with the endocrine glands, understanding how energy imbalances manifest as specific physical or hormonal ailments."
+      },
+      {
+        "module_no": 4,
+        "title": "Professional Practice",
+        "description": "Mastering aura scanning (Byosen), applying healing to animals, and maintaining high client ethics for a successful, professional Reiki practitioner career."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "tarot-reading-diploma",
+    "subject_key": "tarot-reading",
+    "tier": "diploma",
+    "name": "Tarot Reading",
+    "order": 9,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "The Fool's Journey",
+        "description": "An in-depth study of the 22 Major Arcana cards, representing significant life lessons and the soul's path toward spiritual enlightenment."
+      },
+      {
+        "module_no": 2,
+        "title": "The Minor Arcana",
+        "description": "Explores the four suited elements—Cups (Water), Wands (Fire), Swords (Air), and Pentacles (Earth)—to decode daily life events and emotions."
+      },
+      {
+        "module_no": 3,
+        "title": "Spread Mastery",
+        "description": "Mastering diverse layouts, ranging from simple Three-Card Spreads for quick insights to the complex, detailed Celtic Cross for deep analysis."
+      },
+      {
+        "module_no": 4,
+        "title": "Intuitive Development",
+        "description": "Enhancing psychic skills through symbology and color meanings, while establishing a professional foundation rooted in strict reading ethics and boundaries."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "nakshatra-diploma",
+    "subject_key": "nakshatra",
+    "tier": "diploma",
+    "name": "Nakshatra (Lunar Mansions)",
+    "order": 10,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Mythology & Symbols",
+        "description": "Explores the 27 Nakshatras, their unique mythological stories, sacred symbols, and the specific ruling deities that govern their cosmic energies."
+      },
+      {
+        "module_no": 2,
+        "title": "Padas & Navamsha",
+        "description": "Delves into the four Padas (quarters) of each Nakshatra, explaining how they determine planetary placements within the critical Navamsha (D9) chart."
+      },
+      {
+        "module_no": 3,
+        "title": "Muhurta & Personality",
+        "description": "Utilizes Nakshatras to identify auspicious timing (Muhurta) for life events and decodes deep-seated personality traits based on the Moon's mansion."
+      },
+      {
+        "module_no": 4,
+        "title": "Advanced Chakras",
+        "description": "Mastering complex predictive tools like the Sarvatobhadra Chakra for worldly events and the Navatara Chakra for personal transit results."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "crystal-diploma",
+    "subject_key": "crystal",
+    "tier": "diploma",
+    "name": "Crystal",
+    "order": 11,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Rudraksha Fundamentals",
+        "description": "Explores the origin and mythology of 1–21 Mukhi Rudraksha, teaching students how to verify authenticity and identify genuine seeds."
+      },
+      {
+        "module_no": 2,
+        "title": "Crystal Healing",
+        "description": "Mastering programming and cleansing techniques, while learning how to create crystal grids to amplify energy for specific life manifestations."
+      },
+      {
+        "module_no": 3,
+        "title": "Synergistic Combination",
+        "description": "Techniques for combining Rudraksha and crystals effectively, ensuring they align perfectly with an individual's birth chart for maximum benefit."
+      },
+      {
+        "module_no": 4,
+        "title": "Therapeutic Bio-energy",
+        "description": "Utilizing these tools for stress management and physical ailments, focusing on balancing the body’s bio-energy and enhancing overall holistic health."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "palmistry-diploma",
+    "subject_key": "palmistry",
+    "tier": "diploma",
+    "name": "Palmistry (Chirognomy & Chiromancy)",
+    "order": 12,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Hand Types & Texture",
+        "description": "Analyses elementary, spatulate, and psychic hand shapes alongside skin texture and colour to determine a person's temperament and energy."
+      },
+      {
+        "module_no": 2,
+        "title": "The Three Major Lines Mastering the Heart, Head, and Life lines to decode an individual's emotional capacity, intellectual style, and physical vitality levels.",
+        "description": ""
+      },
+      {
+        "module_no": 3,
+        "title": "Mounts & Minor Lines",
+        "description": "Explores the planetary mounts and secondary lines like Fate, Sun, and Mercury, revealing career success, fame, and health indicators."
+      },
+      {
+        "module_no": 4,
+        "title": "Signs & Timing",
+        "description": "Interprets special markings like crosses, squares, and stars while applying precise techniques to time significant life events on the lines."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "rudraksha-diploma",
+    "subject_key": "rudraksha",
+    "tier": "diploma",
+    "name": "Rudraksha",
+    "order": 13,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Introduction & Fundamentals of Rudraksha",
+        "description": "Introduction & Fundamentals of Rudraksha An introduction to the history, mythological origin, and botanical details (Elaeocarpus Ganitrus) of Rudraksha. This module covers the core classification of types (1–21 Mukhi), the spiritual and scientific importance of the beads, and foundational natural vs. artificial identification concepts."
+      },
+      {
+        "module_no": 2,
+        "title": "Mukhi Classification & Benefits",
+        "description": "Mukhi Classification & Benefits A detailed study of 1 to 14 Mukhi Rudraksha, focusing on their ruling planets, deities, and specific spiritual, health, and astrological benefits. Students will learn the criteria for who should wear which bead and how to design specific combinations of Rudraksha."
+      },
+      {
+        "module_no": 3,
+        "title": "Testing, Energization & Wearing Methods",
+        "description": "Testing, Energization & Wearing Methods Step-by-step physical testing and identification techniques to confidently separate original beads from fake counterparts. This module covers precise purification rituals (Shuddhi process), proper energization methods (Pran Pratishtha process), and vital wearing rules and precautions."
+      },
+      {
+        "module_no": 4,
+        "title": "Practical Applications & Professional Use",
+        "description": "Practical Applications & Professional Use Advanced application of Rudraksha in astrological remedies and therapy basics. Learn client consultation frameworks to suggest appropriate combinations, alongside essential business guidance on sourcing, pricing, and analyzing real-world case studies."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "numerology-bachelor",
+    "subject_key": "numerology",
+    "tier": "bachelor",
+    "name": "Numerology",
+    "order": 1,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "History & Philosophy",
+        "description": "Explores the origins and vibrational philosophies of the Pythagorean, Chaldean, and Vedic schools to understand the foundational power of numbers."
+      },
+      {
+        "module_no": 2,
+        "title": "Core Chart & Grids",
+        "description": "Mastering the Core Chart and advanced grid systems like the Lo Shu Grid and Vedic Grid for spatial destiny analysis."
+      },
+      {
+        "module_no": 3,
+        "title": "Chronology & Forecasting",
+        "description": "Calculating Personal Years, Life Path Periods, and Pinnacle Years to accurately predict significant timing and major transitions in one's life."
+      },
+      {
+        "module_no": 4,
+        "title": "Relationship & Business",
+        "description": "Analysing Marriage Compatibility and optimizing Brand Names using numeric vibrations to ensure harmonious partnerships and commercial success for business ventures."
+      },
+      {
+        "module_no": 5,
+        "title": "Graphology & Signature",
+        "description": "Investigating the profound link between numeric vibrations and handwriting, using Signature Analysis to identify and correct subconscious personality blocks."
+      },
+      {
+        "module_no": 6,
+        "title": "Ethics & Remedies",
+        "description": "Focuses on Remedial Numerology, professional Client Consultation techniques, and maintaining high ethical standards throughout a numerologist’s professional practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vedic-astrology-bachelor",
+    "subject_key": "vedic-astrology",
+    "tier": "bachelor",
+    "name": "Vedic Astrology (Jyotish)",
+    "order": 2,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Siddhanta & Math",
+        "description": "Covers the astronomical foundations of Jyotish, calculating planetary longitudes and the mathematical construction of a precise horoscope or \"Kundli.\""
+      },
+      {
+        "module_no": 2,
+        "title": "Graha & Rashi Analysis",
+        "description": "Analyses planetary strength through Shadbala (six-fold strength), Dig Bala (directional strength), and the varying Avasthas (developmental states) of planets."
+      },
+      {
+        "module_no": 3,
+        "title": "Advanced Dasha Systems",
+        "description": "Moves beyond the standard Vimshottari to explore Yogini and Jaimini’s Chara Dashas for more nuanced, multi-layered predictive timing."
+      },
+      {
+        "module_no": 4,
+        "title": "Varga Charts",
+        "description": "Deep dives into Divisional Charts, specifically the D-9 (Navamsha) for marriage/fruitage and the D-10 (Dashamsha) for professional success."
+      },
+      {
+        "module_no": 5,
+        "title": "Ashtakvarga & Transits",
+        "description": "Uses the Ashtakvarga point system to quantify planetary power and analyses Gochar (Transits) to pinpoint the exact timing of events."
+      },
+      {
+        "module_no": 6,
+        "title": "Remedial Jyotish",
+        "description": "Focuses on the practical application of Mantras, Yantras, and Muhurta (choosing auspicious moments) to balance planetary energies and karma."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "kp-astrology-bachelor",
+    "subject_key": "kp-astrology",
+    "tier": "bachelor",
+    "name": "KP Astrology",
+    "order": 3,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Placidus vs. Vedic",
+        "description": "Compares the Placidus House System with traditional Vedic Bhava Chalit, establishing why exact house boundaries are crucial for KP."
+      },
+      {
+        "module_no": 2,
+        "title": "The Sub-Lord Theory",
+        "description": "Delves into the Sub-Lord, the defining feature of KP that divides each star into nine parts for unparalleled predictive precision."
+      },
+      {
+        "module_no": 3,
+        "title": "Cuspal Interlinks",
+        "description": "Explores Cuspal Interlinks, interpreting the twelve houses through their Star Lords to determine the actual promise of any event."
+      },
+      {
+        "module_no": 4,
+        "title": "Horary (Prashna)",
+        "description": "Mastering Horary Astrology to answer specific queries by using a number between 1 and 249 when birth time is unknown."
+      },
+      {
+        "module_no": 5,
+        "title": "Ruling Planets (RP)",
+        "description": "Teaches the Ruling Planets (RP) theory, applying \"Divine Time\" to verify charts, rectify birth times, and confirm specific predictions."
+      },
+      {
+        "module_no": 6,
+        "title": "Practical Synthesis",
+        "description": "Synthesizes all techniques to predict marriage, career, and health with exact timing by combining Sub-Lords and planetary periods (Dasha)."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "gemstone-science-bachelor",
+    "subject_key": "gemstone-science",
+    "tier": "bachelor",
+    "name": "Gemstone Science (Ratna Shastra)",
+    "order": 4,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Gemology Fundamentals",
+        "description": "Covers physical properties like Refractive Index, Specific Gravity, and Hardness (Mohs scale) to scientifically classify and identify various gemstone species."
+      },
+      {
+        "module_no": 2,
+        "title": "Planetary Gemology",
+        "description": "Explores the metaphysical relationship between cosmic light, colour frequencies, and the nine Grahas, explaining how gems filter planetary energies."
+      },
+      {
+        "module_no": 3,
+        "title": "Identification & Testing",
+        "description": "Teaches advanced laboratory techniques to distinguish natural gems from heat-treated, fracture-filled, or synthetic stones using specialized gemmological tools."
+      },
+      {
+        "module_no": 4,
+        "title": "Therapeutic Prescription",
+        "description": "Focuses on the precise weight (Ratti), appropriate setting metal, and the specific Muhurta (auspicious timing) required for wearing stones."
+      },
+      {
+        "module_no": 5,
+        "title": "Substitutes (Uparatnas)",
+        "description": "Analyzes when to use semi-precious alternatives, evaluating their effectiveness and cost-benefits compared to the primary, more expensive Navaratna gems."
+      },
+      {
+        "module_no": 6,
+        "title": "Markets & Rituals",
+        "description": "Discusses global gem markets, ethical sourcing, and the sacred Pran Pratishtha (energization) rituals necessary to activate a gemstone's power."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vastu-shastra-bachelor",
+    "subject_key": "vastu-shastra",
+    "tier": "bachelor",
+    "name": "Vastu Shastra",
+    "order": 5,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Vastu Purusha Mandala",
+        "description": "Analyses the 85 energy points and 45 deities within the sacred grid to align human structures with cosmic resonance."
+      },
+      {
+        "module_no": 2,
+        "title": "Residential Vastu",
+        "description": "Focuses on room-by-room planning to optimize internal energy flow, ensuring the health, prosperity, and harmony of all household residents."
+      },
+      {
+        "module_no": 3,
+        "title": "Commercial & Industrial",
+        "description": "Strategies for offices and factories to enhance profitability, maintain labour harmony, and ensure the efficient flow of raw materials."
+      },
+      {
+        "module_no": 4,
+        "title": "Geo-biology & Earth Energies",
+        "description": "Identifies invisible threats like Geopathic Stress and Hartmann Grids, teaching techniques to neutralize harmful earth radiations within a building."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Remedial Vastu",
+        "description": "Utilizes Colour Therapy, Pyramids, and Virtual Partitioning to correct structural flaws (Vastu Doshas) without requiring any physical or costly demolition."
+      },
+      {
+        "module_no": 6,
+        "title": "Town Planning & Landscape",
+        "description": "Covers plot selection, external environments, and landscaping principles to ensure the surrounding land supports the building's overall energetic quality."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "lal-kitab-bachelor",
+    "subject_key": "lal-kitab",
+    "tier": "bachelor",
+    "name": "Lal Kitab",
+    "order": 6,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Lal Kitab Grammar",
+        "description": "Introduces unique terminology like Dharmi Teva (pious chart) and Andha Teva (blind chart), defining how planets behave in specific houses."
+      },
+      {
+        "module_no": 2,
+        "title": "House Swaps & Aspects",
+        "description": "Mastering Lal Kitab’s unique planetary aspects and house swaps, where planets exchange influences differently than in traditional Vedic astrology."
+      },
+      {
+        "module_no": 3,
+        "title": "Pitra Rin & Remedies",
+        "description": "Identifying Pitra Rin (ancestral curses) through specific planetary combinations and applying targeted remedies to clear deep-seated karmic debts."
+      },
+      {
+        "module_no": 4,
+        "title": "Annual Charts (Varshphal)",
+        "description": "Learning to construct and interpret the Lal Kitab Varshphal, predicting year-by-year events by rotating planets within the annual chart."
+      },
+      {
+        "module_no": 5,
+        "title": "Logic of Remedies",
+        "description": "Explaining the symbolic logic of Upay, such as why specific objects are submerged in water or buried in earth."
+      },
+      {
+        "module_no": 6,
+        "title": "Modern Integration",
+        "description": "Combining ancient Lal Kitab wisdom with modern lifestyle adjustments, ensuring remedies remain practical and effective in today’s urban environments."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "face-reading-bachelor",
+    "subject_key": "face-reading",
+    "tier": "bachelor",
+    "name": "Face Reading (Physiognomy)",
+    "order": 7,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Facial Geography",
+        "description": "Master the 100-Year Map and the 12 Palaces, identifying specific age points and life sectors like career or marriage."
+      },
+      {
+        "module_no": 2,
+        "title": "The Five Elements",
+        "description": "Classifies faces into Wood, Fire, Earth, Metal, or Water types, revealing fundamental personality traits, temperament, and natural life paths."
+      },
+      {
+        "module_no": 3,
+        "title": "Micro-expressions",
+        "description": "Techniques for observing rapid, involuntary facial movements to detect deception and reveal hidden emotions that a person's words may hide."
+      },
+      {
+        "module_no": 4,
+        "title": "Feature Deep Dive",
+        "description": "Analyses the significance of lines, moles, and scars, interpreting their karmic implications and how they signal shifts in future fortune."
+      },
+      {
+        "module_no": 5,
+        "title": "Health & Diagnosis",
+        "description": "Uses facial discoloration and skin texture to identify internal ailments, linking specific facial zones to the health of vital organs."
+      },
+      {
+        "module_no": 6,
+        "title": "Professional Profiling",
+        "description": "Recruiting and Relationship Counselling via Face Reading."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "reiki-healing-bachelor",
+    "subject_key": "reiki-healing",
+    "tier": "bachelor",
+    "name": "Reiki Healing",
+    "order": 8,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Energy Anatomy",
+        "description": "A detailed study of the 7 Chakras and Nadis (energy channels), understanding how life force flows through the human body."
+      },
+      {
+        "module_no": 2,
+        "title": "Attunements & Symbols",
+        "description": "Focuses on Level 1 and 2 attunements, mastering the primary symbols like Cho Ku Rei and Sei He Ki for healing."
+      },
+      {
+        "module_no": 3,
+        "title": "Distance & Time Healing",
+        "description": "Teaches Distance Healing across space and Time-Travel Healing to clear past traumas, bridging the gap between past and present."
+      },
+      {
+        "module_no": 4,
+        "title": "Reiki Master Level (3A)",
+        "description": "The transition to Mastery, introducing the Dai Ko Myo symbol to access the highest frequencies of spiritual and physical healing."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Techniques",
+        "description": "Explores Psychic Surgery to remove deep energetic blockages and Aura Shielding to protect the practitioner and client from negative influences."
+      },
+      {
+        "module_no": 6,
+        "title": "Clinical Practice",
+        "description": "Guidelines for establishing a professional healing center, managing client records, and upholding the highest standards of practitioner ethics and conduct."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "tarot-reading-bachelor",
+    "subject_key": "tarot-reading",
+    "tier": "bachelor",
+    "name": "Tarot Reading",
+    "order": 9,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Esoteric Origins",
+        "description": "Explores the mystical intersections of Tarot, the Kabbalistic Tree of Life, and Astrology, revealing the hidden planetary and elemental correspondences."
+      },
+      {
+        "module_no": 2,
+        "title": "Major Arcana",
+        "description": "A deep dive into archetypal psychology and the 22 life-path lessons, analysing the soul's evolution through the Fool’s Journey."
+      },
+      {
+        "module_no": 3,
+        "title": "Minor Arcana",
+        "description": "Analyses the numerical progression (1–10) and the four court cards, focusing on Elemental Dignities to interpret situational energy shifts."
+      },
+      {
+        "module_no": 4,
+        "title": "Advanced Spreads",
+        "description": "Mastering complex layouts like the Wheel of the Year, Zodiac Spread, and Relationship Tree for comprehensive, long-term life path forecasting."
+      },
+      {
+        "module_no": 5,
+        "title": "Intuition & Mediumship",
+        "description": "Developing psychic sensitivity to connect with the \"Higher Self\", using meditation and channelling to receive messages beyond the card symbols."
+      },
+      {
+        "module_no": 6,
+        "title": "Professional Reading",
+        "description": "Focuses on the ethics of professional practice, covering psychological boundaries, managing client expectations, and handling sensitive or high-stakes topics safely."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "nakshatra-bachelor",
+    "subject_key": "nakshatra",
+    "tier": "bachelor",
+    "name": "Nakshatra (Lunar Mansions)",
+    "order": 10,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Gana Classification",
+        "description": "Categorizes the 27 Nakshatras into Deva, Manushya, and Rakshasa Ganas, revealing fundamental temperament, spiritual nature, and social compatibility."
+      },
+      {
+        "module_no": 2,
+        "title": "Padas & Navamsha",
+        "description": "Explores the 108 quarters (Padas), teaching how these micro-divisions shape the Navamsha (D9) chart and determine a planet's true strength."
+      },
+      {
+        "module_no": 3,
+        "title": "Predictive Power",
+        "description": "Analyses the specific results of planets residing in different stars, uncovering hidden destiny patterns that traditional sign-based astrology often misses."
+      },
+      {
+        "module_no": 4,
+        "title": "Muhurta & Compatibility",
+        "description": "Utilizes stars for Auspicious Timing (Muhurta) and Ashta-Koot matching, ensuring harmony in marriage and success in new ventures."
+      },
+      {
+        "module_no": 5,
+        "title": "Nadi Nakshatras",
+        "description": "Mastering the Navatara (9-star) system—Janma, Sampat, Vipat, etc.—to identify which transiting planets will bring wealth, danger, or success."
+      },
+      {
+        "module_no": 6,
+        "title": "Remedial Science",
+        "description": "Teaches holistic remedies including specific mantras, planetary deities, and the planting of sacred trees associated with each individual star."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "crystal-bachelor",
+    "subject_key": "crystal",
+    "tier": "bachelor",
+    "name": "Crystal & Rudraksha Science",
+    "order": 11,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Sacred Geometry",
+        "description": "Explores crystal lattices and vibration frequencies, understanding how internal atomic structures influence the energy and healing properties of gemstones."
+      },
+      {
+        "module_no": 2,
+        "title": "Botany & Biology",
+        "description": "Focuses on identifying 1–21 Mukhi seeds and the rare Gauri Shankar, studying the botanical traits of the _Elaeocarpus ganitrus_ ."
+      },
+      {
+        "module_no": 3,
+        "title": "Layouts & Grids",
+        "description": "Teaches the art of creating energy vortexes through specific crystal grids to harmonize residential spaces and the human bio-field."
+      },
+      {
+        "module_no": 4,
+        "title": "Combinations (Siddha Mala)",
+        "description": "Covers the Siddha Mala—a scientific pairing of diverse Rudrakshas to balance all planets and chakras for total holistic transformation."
+      },
+      {
+        "module_no": 5,
+        "title": "Cleansing & Programming",
+        "description": "Detailing the chemical and spiritual maintenance of tools, ensuring crystals and Rudrakshas are regularly purified and programmed with specific intentions."
+      },
+      {
+        "module_no": 6,
+        "title": "Holistic Prescription",
+        "description": "Mastering Crystal and Rudraksha synergy to balance the five elements, prescribing specific combinations to treat physical, emotional, and spiritual imbalances."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "palmistry-bachelor",
+    "subject_key": "palmistry",
+    "tier": "bachelor",
+    "name": "Palmistry",
+    "order": 12,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Chirognomy & Flexibility",
+        "description": "Analyses hand shapes, finger lengths, and thumb flexibility to decode fundamental personality traits, willpower, and an individual's natural temperament."
+      },
+      {
+        "module_no": 2,
+        "title": "Chiromancy & Lines",
+        "description": "Mastering the 3 Primary lines (Life, Head, Heart) and 8 Secondary lines to map out emotional and physical life paths."
+      },
+      {
+        "module_no": 3,
+        "title": "Mount Analysis",
+        "description": "Explores how planetary mounts like Jupiter and Venus influence human behaviour, ambition, and the capacity for love and leadership."
+      },
+      {
+        "module_no": 4,
+        "title": "Rare Sacred Marks",
+        "description": "Interprets auspicious signs like the Fish, Trident, Lotus, and Temple, which signify unique spiritual gifts, wealth, and divine protection."
+      },
+      {
+        "module_no": 5,
+        "title": "Timing & Biological Clock",
+        "description": "Teaches precise techniques for timing life events by using the Life Line and Fate Line as a chronological biological clock."
+      },
+      {
+        "module_no": 6,
+        "title": "Forensic & Health",
+        "description": "Identifies health risks and deep-seated psychological patterns through skin ridges and nail analysis, bridging palmistry with modern holistic wellness."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "rudraksha-bachelor",
+    "subject_key": "rudraksha",
+    "tier": "bachelor",
+    "name": "Ruddraksha",
+    "order": 13,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Rudraksha Fundamentals",
+        "description": "Fundamentals of Sacred Beads An introduction to the history and mythology of Rudraksha, exploring its origin and production areas across Nepal, Indonesia, and India. This module covers the botanical structure of the beads, classification based on Mukhi, and its spiritual significance in ancient scriptures."
+      },
+      {
+        "module_no": 2,
+        "title": "Detailed Mukhi Study",
+        "description": "Classification and Sacred Properties A deep dive into the 1 to 21 Mukhi Rudraksha classification, including their ruling deities and corresponding planetary energies. Students will learn the specific Beej mantras for each Mukhi, along with their benefits, contraindications, and rare varieties like the Gauri Shankar and Ganesh Rudraksha."
+      },
+      {
+        "module_no": 3,
+        "title": "Authentication & Quality",
+        "description": "Identification and Fraud Awareness Step-by-step physical identification techniques and laboratory testing basics to differentiate between real and fake Rudraksha. This module teaches quality grading based on size, shape, and origin, helping practitioners navigate market fraud."
+      },
+      {
+        "module_no": 4,
+        "title": "Energization & Rituals",
+        "description": "Purification and Maintenance A practical guide to Rudraksha purification methods and the precise Pran Pratishtha (energization) procedure. Learn the mantra activation process, identifying auspicious days and timings for wearing them, and essential maintenance and care rules."
+      },
+      {
+        "module_no": 5,
+        "title": "Astrological Applications",
+        "description": "Remedies and Chakra Healing Techniques for recommending Rudraksha according to a client's horoscope and using them as planetary remedies. This module covers the concepts of Chakra healing, physical health benefits, and formulating therapy concepts through case-study-based recommendations."
+      },
+      {
+        "module_no": 6,
+        "title": "Professional Practice",
+        "description": "Consulting and Business Basics Advanced client consultation methodologies and professional recommendation frameworks. This module covers creating effective Rudraksha combinations for specific life problems, ethical practices, and the essentials of setting up a Rudraksha business, concluding with a final assessment project"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "numerology-master",
+    "subject_key": "numerology",
+    "tier": "master",
+    "name": "Numerology",
+    "order": 1,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "History & Philosophy",
+        "description": "Explores the Pythagorean, Chaldean, and Vedic schools, detailing how number vibrations influence human destiny across different ancient civilizations."
+      },
+      {
+        "module_no": 2,
+        "title": "The Core Chart",
+        "description": "Mastering the Life Path, Expression, Soul Urge, and Personality numbers to create a comprehensive profile of an individual's character."
+      },
+      {
+        "module_no": 3,
+        "title": "Advanced Grid Systems",
+        "description": "Detailed study of the Lo Shu Grid and Vedic Grid, analysing missing numbers and directional arrows of fortune."
+      },
+      {
+        "module_no": 4,
+        "title": "Chronology & Forecasting",
+        "description": "Calculating Personal Years, Months, and Days alongside Pinnacle Cycles to predict major life turning points and optimal timing."
+      },
+      {
+        "module_no": 5,
+        "title": "Relationship Dynamics",
+        "description": "Analysing marriage compatibility and business partnerships by comparing core numbers to identify harmonic resonances or potential vibrational conflicts."
+      },
+      {
+        "module_no": 6,
+        "title": "Business & Brand Optimization",
+        "description": "Applying numerological principles to brand naming, mobile numbers, and bank accounts to align professional ventures with success-oriented frequencies."
+      },
+      {
+        "module_no": 7,
+        "title": "Graphology & Signatures",
+        "description": "Investigating the link between numeric vibrations and handwriting, using signature analysis to correct subconscious blocks and enhance personality."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Consultation",
+        "description": "Focuses on remedial numerology, ethical client handling, and integrating numeric insights into a professional holistic astrology practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vedic-astrology-master",
+    "subject_key": "vedic-astrology",
+    "tier": "master",
+    "name": "Vedic Astrology",
+    "order": 2,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Siddhanta & Astronomy",
+        "description": "Covers the mathematical foundations of the horoscope, calculating planetary longitudes, and understanding the cosmic mechanics of the Zodiac."
+      },
+      {
+        "module_no": 2,
+        "title": "Graha & Rashi Analysis",
+        "description": "In-depth study of planetary strengths (Shadbala), directional strength (Dig Bala), and how signs modify the behavior of the nine Grahas."
+      },
+      {
+        "module_no": 3,
+        "title": "Bhava & House Lords",
+        "description": "Analyses the 12 Bhavas (houses), focusing on the placement of house lords and the impact of planetary aspects (Drishti)."
+      },
+      {
+        "module_no": 4,
+        "title": "Advanced Dasha Systems",
+        "description": "Mastering the Vimshottari Dasha and seasonal cycles like Yogini or Chara Dashas to pinpoint the exact timing of life events."
+      },
+      {
+        "module_no": 5,
+        "title": "Varga (Divisional) Charts",
+        "description": "Deep dives into the 16 Shodashvargas, primarily the Navamsha (D9) for fruitage and Dashamsha (D10) for career and status."
+      },
+      {
+        "module_no": 6,
+        "title": "Ashtakvarga & Transits",
+        "description": "Utilizing the Ashtakvarga point system to quantify planetary power and tracking Gochar (Transits) to predict immediate and future outcomes."
+      },
+      {
+        "module_no": 7,
+        "title": "Muhurta & Panchanga",
+        "description": "The science of Electional Astrology, using the five limbs of the Panchanga to select auspicious moments for vital activities."
+      },
+      {
+        "module_no": 8,
+        "title": "Remedial Jyotish & Ethics",
+        "description": "Applying Mantra, Yantra, and Gemstone remedies while maintaining high ethical standards and psychological sensitivity during professional client consultations."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "kp-astrology-master",
+    "subject_key": "kp-astrology",
+    "tier": "master",
+    "name": "KP Astrology",
+    "order": 3,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Fundamental Principles",
+        "description": "Compares the Placidus House System with Vedic Bhava Chalit, establishing why exact house boundaries are crucial for KP precision."
+      },
+      {
+        "module_no": 2,
+        "title": "The Sub-Lord Theory",
+        "description": "Delves into the Sub-Lord, the defining feature of KP that divides each star into nine parts for unparalleled predictive accuracy."
+      },
+      {
+        "module_no": 3,
+        "title": "Cuspal Interlinks",
+        "description": "Explores Cuspal Interlinks, interpreting the twelve houses through their Star Lords to determine the actual promise of life events."
+      },
+      {
+        "module_no": 4,
+        "title": "Significance & Indicators",
+        "description": "Mastering Planetary Significators (A, B, C, D levels) to identify which houses a planet will manifest during its Dasha."
+      },
+      {
+        "module_no": 5,
+        "title": "Horary (Prashna) Astrology",
+        "description": "Using Horary Astrology to solve specific queries by selecting a number between 1 and 249 when birth time is unknown."
+      },
+      {
+        "module_no": 6,
+        "title": "Ruling Planets (RP)",
+        "description": "Teaches the Ruling Planets (RP) theory, applying \"Divine Time\" to verify charts, rectify birth times, and confirm specific predictions."
+      },
+      {
+        "module_no": 7,
+        "title": "Timing of Events",
+        "description": "Synthesizes Dasha, Bhukti, and Transits with Sub-Lord strength to predict marriage, career, and health with exact calendar dates."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Synthesis",
+        "description": "Focuses on advanced case studies, ethical consultation, and integrating KP techniques into a modern, high-precision astrological practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "gemstone-science-master",
+    "subject_key": "gemstone-science",
+    "tier": "master",
+    "name": "Gemstone Science",
+    "order": 4,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Physical Gemology",
+        "description": "Covers scientific properties like Refractive Index, Specific Gravity, and Mohs Hardness to accurately identify and classify various gemstone species."
+      },
+      {
+        "module_no": 2,
+        "title": "Cosmic Colour Theory",
+        "description": "Explores the metaphysical relationship between planetary light frequencies and the seven colours of the prism to balance energetic deficiencies."
+      },
+      {
+        "module_no": 3,
+        "title": "Lab Testing & Identification",
+        "description": "Teaches advanced techniques to distinguish natural stones from synthetic, heat-treated, or glass-filled imitations using specialized microscopic tools."
+      },
+      {
+        "module_no": 4,
+        "title": "The Navaratna Framework",
+        "description": "In-depth study of the nine primary gems, their planetary rulers, chemical compositions, and their specific impacts on the human bio-field."
+      },
+      {
+        "module_no": 5,
+        "title": "Substitutes (Uparatnas)",
+        "description": "Analyses semi-precious alternatives like Amethyst or Citrine, evaluating their vibrational efficacy compared to expensive primary gemstones."
+      },
+      {
+        "module_no": 6,
+        "title": "Prescription & Weight",
+        "description": "Mastering the precise Ratti/Carat calculations and selecting the correct finger and metal based on an individual’s birth chart."
+      },
+      {
+        "module_no": 7,
+        "title": "Muhurta & Energization",
+        "description": "Focuses on Pran Pratishtha rituals and choosing the exact auspicious timing to activate a gemstone's latent cosmic power."
+      },
+      {
+        "module_no": 8,
+        "title": "Market Ethics & Sourcing",
+        "description": "Navigating global gem markets, understanding ethical sourcing, and ensuring professional transparency when recommending high-value stones to clients."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vastu-shastra-master",
+    "subject_key": "vastu-shastra",
+    "tier": "master",
+    "name": "Vastu Shastra",
+    "order": 5,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Vastu Purusha Mandala",
+        "description": "Analyses the 85 energy points and 45 deities within the sacred grid to align human structures with cosmic resonance."
+      },
+      {
+        "module_no": 2,
+        "title": "Residential Vastu",
+        "description": "Focuses on room-by-room planning to optimize internal energy flow, ensuring the health, prosperity, and harmony of all household residents."
+      },
+      {
+        "module_no": 3,
+        "title": "Commercial & Industrial",
+        "description": "Strategies for offices and factories to enhance profitability, maintain labour harmony, and ensure the efficient flow of raw materials."
+      },
+      {
+        "module_no": 4,
+        "title": "Geo-biology & Earth Energies",
+        "description": "Identifies invisible threats like Geopathic Stress and Hartmann Grids, teaching techniques to neutralize harmful earth radiations within a building."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Remedial Vastu",
+        "description": "Utilizes Color Therapy, Pyramids, and Virtual Partitioning to correct structural flaws (Vastu Doshas) without requiring any physical or costly demolition."
+      },
+      {
+        "module_no": 6,
+        "title": "Town Planning & Landscape",
+        "description": "Covers plot selection, external environments, and landscaping principles to ensure the surrounding land supports the building's overall energetic quality."
+      },
+      {
+        "module_no": 7,
+        "title": "Directions & Five Elements",
+        "description": "Mastering the Pancha Bhootas (Five Elements) and their relationship with the eight cardinal directions to balance the home’s energy."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Consultation",
+        "description": "Focuses on site visit protocols, reading architectural maps, and providing ethical, practical Vastu advice to clients in modern urban settings."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "lal-kitab-master",
+    "subject_key": "lal-kitab",
+    "tier": "master",
+    "name": "Lal Kitab",
+    "order": 6,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Grammar of Lal Kitab",
+        "description": "Introduces unique terminology like Dharmi Teva (pious chart) and Andha Teva (blind chart), defining how planets behave in specific houses."
+      },
+      {
+        "module_no": 2,
+        "title": "House Swaps & Aspects",
+        "description": "Mastering Lal Kitab’s unique planetary aspects and house swaps, where planets exchange influences differently than in traditional Vedic astrology."
+      },
+      {
+        "module_no": 3,
+        "title": "Analysing Pitra Rin",
+        "description": "Identifying Pitra Rin (ancestral curses) through specific planetary combinations and applying targeted remedies to clear deep-seated family karmic debts."
+      },
+      {
+        "module_no": 4,
+        "title": "Annual Charts (Varshphal)",
+        "description": "Learning to construct and interpret the Lal Kitab Varshphal, predicting year-by-year events by rotating planets within the annual chart."
+      },
+      {
+        "module_no": 5,
+        "title": "The Logic of Remedies",
+        "description": "Explaining the symbolic logic of Upay, such as why specific objects are submerged in water or buried in earth."
+      },
+      {
+        "module_no": 6,
+        "title": "Debt & Sacrifice (Bali)",
+        "description": "Studying the concept of sacrificial planets (Bali ka Bakra), where one planet’s negative influence is transferred to another for protection."
+      },
+      {
+        "module_no": 7,
+        "title": "Blind & Half-Blind Charts",
+        "description": "Advanced analysis of Andha and Dharmi Tevas, focusing on how to \"awaken\" dormant houses and planets through specific rituals."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Integration",
+        "description": "Combining ancient Lal Kitab wisdom with modern lifestyle adjustments, ensuring remedies remain practical and effective in today’s urban environments."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "face-reading-master",
+    "subject_key": "face-reading",
+    "tier": "master",
+    "name": "Face Reading",
+    "order": 7,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Facial Geography",
+        "description": "Master the 100-Year Map and the 12 Palaces, identifying specific age points and life sectors like career or wealth."
+      },
+      {
+        "module_no": 2,
+        "title": "The Five Elements",
+        "description": "Classifies faces into Wood, Fire, Earth, Metal, or Water types, revealing fundamental personality traits and natural life paths."
+      },
+      {
+        "module_no": 3,
+        "title": "Micro-expressions",
+        "description": "Techniques for observing rapid, involuntary facial movements to detect deception and reveal hidden emotions that a person's words hide."
+      },
+      {
+        "module_no": 4,
+        "title": "Feature Deep Dive",
+        "description": "Analyzes the significance of lines, moles, and scars, interpreting their karmic implications and how they signal shifts in fortune."
+      },
+      {
+        "module_no": 5,
+        "title": "Health & Diagnosis",
+        "description": "Uses facial discoloration and skin texture to identify internal ailments, linking specific facial zones to the health of organs."
+      },
+      {
+        "module_no": 6,
+        "title": "The Three Divisions",
+        "description": "Study the Upper, Middle, and Lower zones of the face to evaluate intelligence, drive, and late-life security respectively."
+      },
+      {
+        "module_no": 7,
+        "title": "Eye & Brow Analysis",
+        "description": "Detailed examination of eye shapes and eyebrow density, which reveal an individual’s true emotional nature and their social standing."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Synthesis",
+        "description": "Integrating face reading with astrological charts for a holistic character assessment and ethical counseling in a professional setting."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "reiki-healing-master",
+    "subject_key": "reiki-healing",
+    "tier": "master",
+    "name": "Reiki Healing",
+    "order": 8,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Energy Anatomy",
+        "description": "Detailed study of the 7 Chakras and Nadis, understanding how life force flows through the human bio-field and aura."
+      },
+      {
+        "module_no": 2,
+        "title": "Level 1 & 2 Attunements",
+        "description": "Mastering the primary healing symbols—Cho Ku Rei, Sei He Ki, and Hon Sha Ze Sho Nen—to channel energy."
+      },
+      {
+        "module_no": 3,
+        "title": "Distance & Time Healing",
+        "description": "Techniques for Distance Healing across space and Time-Travel Healing to clear past traumas and future anxieties effectively."
+      },
+      {
+        "module_no": 4,
+        "title": "Reiki Master Level (3A)",
+        "description": "The transition to Mastery, introducing the Dai Ko Myo symbol to access the highest frequencies of spiritual and physical healing."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Healing Techniques",
+        "description": "Explores Psychic Surgery to remove deep energetic blockages and Aura Shielding to protect both the practitioner and the client."
+      },
+      {
+        "module_no": 6,
+        "title": "Animal & Nature Reiki",
+        "description": "Adapting healing frequencies for animals, plants, and environments, expanding the practitioner's ability to harmonize various life forms and spaces."
+      },
+      {
+        "module_no": 7,
+        "title": "Crystal Reiki Integration",
+        "description": "Combining the vibrational power of Crystals with Reiki energy to amplify healing results and balance specific planetary deficiencies."
+      },
+      {
+        "module_no": 8,
+        "title": "Clinical Practice & Ethics",
+        "description": "Guidelines for setting up a healing centre, managing professional client relationships, and maintaining high ethical standards in spiritual practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "tarot-reading-master",
+    "subject_key": "tarot-reading",
+    "tier": "master",
+    "name": "Tarot Reading",
+    "order": 9,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Esoteric Origins",
+        "description": "Explores the mystical intersections of Tarot, the Kabbalistic Tree of Life, and Astrology, revealing hidden planetary and elemental correspondences."
+      },
+      {
+        "module_no": 2,
+        "title": "Major Arcana",
+        "description": "A deep dive into archetypal psychology and the 22 life-path lessons, analysing the soul's evolution through the Fool’s Journey."
+      },
+      {
+        "module_no": 3,
+        "title": "Minor Arcana",
+        "description": "Analyses the numerical progression (1–10) and the four court cards, focusing on Elemental Dignities to interpret energy shifts."
+      },
+      {
+        "module_no": 4,
+        "title": "Advanced Spreads",
+        "description": "Mastering complex layouts like the Celtic Cross, Zodiac Spread, and Wheel of the Year for comprehensive, long-term life forecasting."
+      },
+      {
+        "module_no": 5,
+        "title": "Intuition & Mediumship",
+        "description": "Developing psychic sensitivity to connect with the \"Higher Self\", using meditation and channelling to receive messages beyond card symbols."
+      },
+      {
+        "module_no": 6,
+        "title": "Comparative Tarot",
+        "description": "Studies different decks like Rider-Waite, Thoth, and Marseille, understanding how artistic variations alter the symbolic and energetic interpretations."
+      },
+      {
+        "module_no": 7,
+        "title": "Reversals & Shadow Work",
+        "description": "Interpreting reversed cards to identify internal blockages, repressed emotions, and the \"shadow\" aspects of a querent’s current situation."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Reading",
+        "description": "Focuses on the ethics of professional practice, covering psychological boundaries, client management, and handling sensitive, high-stakes topics safely."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "nakshatra-master",
+    "subject_key": "nakshatra",
+    "tier": "master",
+    "name": "Nakshatra",
+    "order": 10,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Gana Classification",
+        "description": "Categorizes the 27 Nakshatras into Deva, Manushya, and Rakshasa Ganas, revealing fundamental temperament, spiritual nature, and social compatibility."
+      },
+      {
+        "module_no": 2,
+        "title": "Padas & Navamsha",
+        "description": "Explores the 108 quarters (Padas), teaching how these micro-divisions shape the Navamsha (D9) chart and determine a planet's true strength."
+      },
+      {
+        "module_no": 3,
+        "title": "Predictive Power",
+        "description": "Analyzes the specific results of planets residing in different stars, uncovering hidden destiny patterns that traditional sign-based astrology often misses."
+      },
+      {
+        "module_no": 4,
+        "title": "Muhurta & Compatibility",
+        "description": "Utilizes stars for Auspicious Timing (Muhurta) and Ashta-Koot matching, ensuring harmony in marriage and success in new ventures."
+      },
+      {
+        "module_no": 5,
+        "title": "Nadi Nakshatras",
+        "description": "Mastering the Navatara (9-star) system—Janma, Sampat, Vipat, etc.—to identify which transiting planets will bring wealth, danger, or success."
+      },
+      {
+        "module_no": 6,
+        "title": "Special Nakshatras",
+        "description": "Study of Abhijit, the hidden 28th star, and sensitive points like Sarpa and Gandanta for identifying life-altering karmic breakthroughs."
+      },
+      {
+        "module_no": 7,
+        "title": "Remedial Nakshatra Science",
+        "description": "Teaches holistic remedies including specific mantras, planetary deities, and the planting of sacred trees associated with each individual star."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Integration",
+        "description": "Synthesizing Nakshatra insights with Vedic and KP systems for high-precision predictions and ethical consultation in a professional practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "crystal-master",
+    "subject_key": "crystal",
+    "tier": "master",
+    "name": "Crystal Rudraksha",
+    "order": 11,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Sacred Geometry & Lattices",
+        "description": "Explores crystal lattices and vibration frequencies, understanding how internal atomic structures influence the energy and healing properties of gemstones."
+      },
+      {
+        "module_no": 2,
+        "title": "Botany & Rudraksha Biology",
+        "description": "Focuses on identifying 1–21 Mukhi seeds and the rare Gauri Shankar, studying the botanical traits of the _Elaeocarpus ganitrus_ ."
+      },
+      {
+        "module_no": 3,
+        "title": "Layouts & Energy Grids",
+        "description": "Teaches the art of creating energy vortexes through specific crystal grids to harmonize residential spaces and the human bio-field."
+      },
+      {
+        "module_no": 4,
+        "title": "Siddha Mala Combinations",
+        "description": "Covers the Siddha Mala—a scientific pairing of diverse Rudrakshas to balance all planets and chakras for total holistic transformation."
+      },
+      {
+        "module_no": 5,
+        "title": "Cleansing & Programming",
+        "description": "Detailing the chemical and spiritual maintenance of tools, ensuring crystals and Rudrakshas are regularly purified and programmed with specific intentions."
+      },
+      {
+        "module_no": 6,
+        "title": "Holistic Element Balancing",
+        "description": "Mastering Crystal and Rudraksha synergy to balance the five elements, prescribing specific combinations to treat physical and spiritual imbalances."
+      },
+      {
+        "module_no": 7,
+        "title": "Authentic Testing",
+        "description": "Teaches advanced lab testing methods to distinguish genuine Rudrakshas and crystals from common fakes, glass imitations, or carved wood."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Prescription",
+        "description": "Focuses on client consultation ethics, determining the right combinations based on an individual’s birth chart, goals, and current life challenges."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "palmistry-master",
+    "subject_key": "palmistry",
+    "tier": "master",
+    "name": "Palmistry",
+    "order": 12,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Chirognomy & Hand Types",
+        "description": "Analyses hand shapes, finger lengths, and thumb flexibility to decode fundamental personality traits, willpower, and an individual's natural temperament."
+      },
+      {
+        "module_no": 2,
+        "title": "Chiromancy & Primary Lines",
+        "description": "Mastering the 3 Primary lines (Life, Head, Heart) to map out physical vitality, mental capacity, and emotional life paths."
+      },
+      {
+        "module_no": 3,
+        "title": "Secondary & Minor Lines",
+        "description": "Explores the 8 Secondary lines, including the Fate, Sun, and Mercury lines, to predict career success, fame, and health."
+      },
+      {
+        "module_no": 4,
+        "title": "Mount Analysis",
+        "description": "Analyses how planetary mounts like Jupiter and Venus influence human behaviour, ambition, and the capacity for love and leadership."
+      },
+      {
+        "module_no": 5,
+        "title": "Rare Sacred Marks",
+        "description": "Interprets auspicious signs like the Fish, Trident, Lotus, and Temple, which signify unique spiritual gifts, wealth, and divine protection."
+      },
+      {
+        "module_no": 6,
+        "title": "Timing & Chronology",
+        "description": "Teaches precise techniques for timing life events by using the Life Line and Fate Line as a chronological biological clock."
+      },
+      {
+        "module_no": 7,
+        "title": "Forensic & Health Palmistry",
+        "description": "Identifies health risks and deep-seated psychological patterns through skin ridges and nail analysis, bridging palmistry with modern holistic wellness."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Consultation",
+        "description": "Focuses on the ethics of palm reading, hand-printing techniques, and integrating palmistry with astrological charts for a comprehensive client analysis."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "rudraksha-master",
+    "subject_key": "rudraksha",
+    "tier": "master",
+    "name": "Rudraksha",
+    "order": 13,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Advanced Fundamentals of Rudraksha",
+        "description": "Advanced Fundamentals of Rudraksha An exploration into the origin and evolution of Rudraksha alongside its detailed botanical and spiritual structures. This module covers core scriptural references from texts like the Shiva Purana and Padma Purana, global varieties, and the unique energetic properties of the beads."
+      },
+      {
+        "module_no": 2,
+        "title": "Complete Mukhi Rudraksha Research",
+        "description": "Complete Mukhi Rudraksha Research A deep-dive analysis into the 1 to 21 Mukhi classification systems. Students will study rare Rudraksha types, their corresponding spiritual powers, specific deity connections, symbolism, planetary correlations, and advanced therapeutic benefits."
+      },
+      {
+        "module_no": 3,
+        "title": "Rare & Special Rudraksha",
+        "description": "Rare & Special Rudraksha Comprehensive study of unique and collector-category beads, including Gauri Shankar, Ganesh, Trijuti, and Garbh Gauri Rudraksha. Learn how to identify, grade, and utilize these high-frequency spiritual tools."
+      },
+      {
+        "module_no": 4,
+        "title": "Scientific Testing & Certification Methods",
+        "description": "Scientific Testing & Certification Methods Advanced methodologies for authenticity testing and quality assurance. This module focuses on structural concepts like X-ray analysis, density testing, international grading standards, and understanding the formal certification process."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Energization & Ritual Science Advanced Energization & Ritual Science A masterclass on advanced Pran Pratishtha rituals, tantra and mantra activation techniques, and special Siddhi processes. Learn the core principles of Muhurat selection (auspicious timing) and strict maintenance rituals.",
+        "description": ""
+      },
+      {
+        "module_no": 6,
+        "title": "Astrology, Numerology & Chakra Integration",
+        "description": "Astrology, Numerology & Chakra Integration Advanced application frameworks for prescribing combinations based on horoscopes and numerology charts. This module covers precise chakra balancing methods, combination therapy design, and problem-specific prescription formulas."
+      },
+      {
+        "module_no": 7,
+        "title": "Rudraksha Therapy & Case Studies",
+        "description": "Rudraksha Therapy & Case Studies Practical application of healing techniques to address stress, health issues, and energetic imbalances. Students will analyze real-world client problems, work through case studies, and master result-tracking methods."
+      },
+      {
+        "module_no": 8,
+        "title": "Research, Teaching & Professional Mastery Research, Teaching & Professional Mastery Transitioning from student to authority with guidance on research documentation, teaching methodologies, and building professional consultation systems. Learn advanced premium client handling and conclude with a final thesis project.",
+        "description": ""
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "numerology-grandmaster",
+    "subject_key": "numerology",
+    "tier": "grandmaster",
+    "name": "Numerology",
+    "order": 1,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "History & Philosophy",
+        "description": "Explores the Pythagorean, Chaldean, and Vedic schools, detailing how number vibrations influence human destiny across different ancient civilizations."
+      },
+      {
+        "module_no": 2,
+        "title": "The Core Chart",
+        "description": "Mastering the Life Path, Expression, Soul Urge, and Personality numbers to create a comprehensive profile of an individual's character."
+      },
+      {
+        "module_no": 3,
+        "title": "Advanced Grid Systems",
+        "description": "Detailed study of the Lo Shu Grid and Vedic Grid, analysing missing numbers and directional arrows of fortune."
+      },
+      {
+        "module_no": 4,
+        "title": "Chronology & Forecasting",
+        "description": "Calculating Personal Years, Months, and Days alongside Pinnacle Cycles to predict major life turning points and optimal timing."
+      },
+      {
+        "module_no": 5,
+        "title": "Relationship Dynamics",
+        "description": "Analysing marriage compatibility and business partnerships by comparing core numbers to identify harmonic resonances or potential vibrational conflicts."
+      },
+      {
+        "module_no": 6,
+        "title": "Business & Brand Optimization",
+        "description": "Applying numerological principles to brand naming, mobile numbers, and bank accounts to align professional ventures with success-oriented frequencies."
+      },
+      {
+        "module_no": 7,
+        "title": "Graphology & Signatures",
+        "description": "Investigating the link between numeric vibrations and handwriting, using signature analysis to correct subconscious blocks and enhance personality."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Consultation",
+        "description": "Focuses on remedial numerology, ethical client handling, and integrating numeric insights into a professional holistic astrology practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vedic-astrology-grandmaster",
+    "subject_key": "vedic-astrology",
+    "tier": "grandmaster",
+    "name": "Vedic Astrology",
+    "order": 2,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Siddhanta & Astronomy",
+        "description": "Covers the mathematical foundations of the horoscope, calculating planetary longitudes, and understanding the cosmic mechanics of the Zodiac."
+      },
+      {
+        "module_no": 2,
+        "title": "Graha & Rashi Analysis",
+        "description": "In-depth study of planetary strengths (Shadbala), directional strength (Dig Bala), and how signs modify the behavior of the nine Grahas."
+      },
+      {
+        "module_no": 3,
+        "title": "Bhava & House Lords",
+        "description": "Analyses the 12 Bhavas (houses), focusing on the placement of house lords and the impact of planetary aspects (Drishti)."
+      },
+      {
+        "module_no": 4,
+        "title": "Advanced Dasha Systems",
+        "description": "Mastering the Vimshottari Dasha and seasonal cycles like Yogini or Chara Dashas to pinpoint the exact timing of life events."
+      },
+      {
+        "module_no": 5,
+        "title": "Varga (Divisional) Charts",
+        "description": "Deep dives into the 16 Shodashvargas, primarily the Navamsha (D9) for fruitage and Dashamsha (D10) for career and status."
+      },
+      {
+        "module_no": 6,
+        "title": "Ashtakvarga & Transits",
+        "description": "Utilizing the Ashtakvarga point system to quantify planetary power and tracking Gochar (Transits) to predict immediate and future outcomes."
+      },
+      {
+        "module_no": 7,
+        "title": "Muhurta & Panchanga",
+        "description": "The science of Electional Astrology, using the five limbs of the Panchanga to select auspicious moments for vital activities."
+      },
+      {
+        "module_no": 8,
+        "title": "Remedial Jyotish & Ethics",
+        "description": "Applying Mantra, Yantra, and Gemstone remedies while maintaining high ethical standards and psychological sensitivity during professional client consultations."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "kp-astrology-grandmaster",
+    "subject_key": "kp-astrology",
+    "tier": "grandmaster",
+    "name": "KP Astrology",
+    "order": 3,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Fundamental Principles",
+        "description": "Compares the Placidus House System with Vedic Bhava Chalit, establishing why exact house boundaries are crucial for KP precision."
+      },
+      {
+        "module_no": 2,
+        "title": "The Sub-Lord Theory",
+        "description": "Delves into the Sub-Lord, the defining feature of KP that divides each star into nine parts for unparalleled predictive accuracy."
+      },
+      {
+        "module_no": 3,
+        "title": "Cuspal Interlinks",
+        "description": "Explores Cuspal Interlinks, interpreting the twelve houses through their Star Lords to determine the actual promise of life events."
+      },
+      {
+        "module_no": 4,
+        "title": "Significance & Indicators",
+        "description": "Mastering Planetary Significators (A, B, C, D levels) to identify which houses a planet will manifest during its Dasha."
+      },
+      {
+        "module_no": 5,
+        "title": "Horary (Prashna) Astrology",
+        "description": "Using Horary Astrology to solve specific queries by selecting a number between 1 and 249 when birth time is unknown."
+      },
+      {
+        "module_no": 6,
+        "title": "Ruling Planets (RP)",
+        "description": "Teaches the Ruling Planets (RP) theory, applying \"Divine Time\" to verify charts, rectify birth times, and confirm specific predictions."
+      },
+      {
+        "module_no": 7,
+        "title": "Timing of Events",
+        "description": "Synthesizes Dasha, Bhukti, and Transits with Sub-Lord strength to predict marriage, career, and health with exact calendar dates."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Synthesis",
+        "description": "Focuses on advanced case studies, ethical consultation, and integrating KP techniques into a modern, high-precision astrological practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "gemstone-science-grandmaster",
+    "subject_key": "gemstone-science",
+    "tier": "grandmaster",
+    "name": "Gemstone Science",
+    "order": 4,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Physical Gemology",
+        "description": "Covers scientific properties like Refractive Index, Specific Gravity, and Mohs Hardness to accurately identify and classify various gemstone species."
+      },
+      {
+        "module_no": 2,
+        "title": "Cosmic Colour Theory",
+        "description": "Explores the metaphysical relationship between planetary light frequencies and the seven colours of the prism to balance energetic deficiencies."
+      },
+      {
+        "module_no": 3,
+        "title": "Lab Testing & Identification",
+        "description": "Teaches advanced techniques to distinguish natural stones from synthetic, heat-treated, or glass-filled imitations using specialized microscopic tools."
+      },
+      {
+        "module_no": 4,
+        "title": "The Navaratna Framework",
+        "description": "In-depth study of the nine primary gems, their planetary rulers, chemical compositions, and their specific impacts on the human bio-field."
+      },
+      {
+        "module_no": 5,
+        "title": "Substitutes (Uparatnas)",
+        "description": "Analyses semi-precious alternatives like Amethyst or Citrine, evaluating their vibrational efficacy compared to expensive primary gemstones."
+      },
+      {
+        "module_no": 6,
+        "title": "Prescription & Weight",
+        "description": "Mastering the precise Ratti/Carat calculations and selecting the correct finger and metal based on an individual’s birth chart."
+      },
+      {
+        "module_no": 7,
+        "title": "Muhurta & Energization",
+        "description": "Focuses on Pran Pratishtha rituals and choosing the exact auspicious timing to activate a gemstone's latent cosmic power."
+      },
+      {
+        "module_no": 8,
+        "title": "Market Ethics & Sourcing",
+        "description": "Navigating global gem markets, understanding ethical sourcing, and ensuring professional transparency when recommending high-value stones to clients."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "vastu-shastra-grandmaster",
+    "subject_key": "vastu-shastra",
+    "tier": "grandmaster",
+    "name": "Vastu Shastra",
+    "order": 5,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Vastu Purusha Mandala",
+        "description": "Analyses the 85 energy points and 45 deities within the sacred grid to align human structures with cosmic resonance."
+      },
+      {
+        "module_no": 2,
+        "title": "Residential Vastu",
+        "description": "Focuses on room-by-room planning to optimize internal energy flow, ensuring the health, prosperity, and harmony of all household residents."
+      },
+      {
+        "module_no": 3,
+        "title": "Commercial & Industrial",
+        "description": "Strategies for offices and factories to enhance profitability, maintain labour harmony, and ensure the efficient flow of raw materials."
+      },
+      {
+        "module_no": 4,
+        "title": "Geo-biology & Earth Energies",
+        "description": "Identifies invisible threats like Geopathic Stress and Hartmann Grids, teaching techniques to neutralize harmful earth radiations within a building."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Remedial Vastu",
+        "description": "Utilizes Color Therapy, Pyramids, and Virtual Partitioning to correct structural flaws (Vastu Doshas) without requiring any physical or costly demolition."
+      },
+      {
+        "module_no": 6,
+        "title": "Town Planning & Landscape",
+        "description": "Covers plot selection, external environments, and landscaping principles to ensure the surrounding land supports the building's overall energetic quality."
+      },
+      {
+        "module_no": 7,
+        "title": "Directions & Five Elements",
+        "description": "Mastering the Pancha Bhootas (Five Elements) and their relationship with the eight cardinal directions to balance the home’s energy."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Consultation",
+        "description": "Focuses on site visit protocols, reading architectural maps, and providing ethical, practical Vastu advice to clients in modern urban settings."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "lal-kitab-grandmaster",
+    "subject_key": "lal-kitab",
+    "tier": "grandmaster",
+    "name": "Lal Kitab",
+    "order": 6,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Grammar of Lal Kitab",
+        "description": "Introduces unique terminology like Dharmi Teva (pious chart) and Andha Teva (blind chart), defining how planets behave in specific houses."
+      },
+      {
+        "module_no": 2,
+        "title": "House Swaps & Aspects",
+        "description": "Mastering Lal Kitab’s unique planetary aspects and house swaps, where planets exchange influences differently than in traditional Vedic astrology."
+      },
+      {
+        "module_no": 3,
+        "title": "Analysing Pitra Rin",
+        "description": "Identifying Pitra Rin (ancestral curses) through specific planetary combinations and applying targeted remedies to clear deep-seated family karmic debts."
+      },
+      {
+        "module_no": 4,
+        "title": "Annual Charts (Varshphal)",
+        "description": "Learning to construct and interpret the Lal Kitab Varshphal, predicting year-by-year events by rotating planets within the annual chart."
+      },
+      {
+        "module_no": 5,
+        "title": "The Logic of Remedies",
+        "description": "Explaining the symbolic logic of Upay, such as why specific objects are submerged in water or buried in earth."
+      },
+      {
+        "module_no": 6,
+        "title": "Debt & Sacrifice (Bali)",
+        "description": "Studying the concept of sacrificial planets (Bali ka Bakra), where one planet’s negative influence is transferred to another for protection."
+      },
+      {
+        "module_no": 7,
+        "title": "Blind & Half-Blind Charts",
+        "description": "Advanced analysis of Andha and Dharmi Tevas, focusing on how to \"awaken\" dormant houses and planets through specific rituals."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Integration",
+        "description": "Combining ancient Lal Kitab wisdom with modern lifestyle adjustments, ensuring remedies remain practical and effective in today’s urban environments."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "face-reading-grandmaster",
+    "subject_key": "face-reading",
+    "tier": "grandmaster",
+    "name": "Face Reading",
+    "order": 7,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Facial Geography",
+        "description": "Master the 100-Year Map and the 12 Palaces, identifying specific age points and life sectors like career or wealth."
+      },
+      {
+        "module_no": 2,
+        "title": "The Five Elements",
+        "description": "Classifies faces into Wood, Fire, Earth, Metal, or Water types, revealing fundamental personality traits and natural life paths."
+      },
+      {
+        "module_no": 3,
+        "title": "Micro-expressions",
+        "description": "Techniques for observing rapid, involuntary facial movements to detect deception and reveal hidden emotions that a person's words hide."
+      },
+      {
+        "module_no": 4,
+        "title": "Feature Deep Dive",
+        "description": "Analyzes the significance of lines, moles, and scars, interpreting their karmic implications and how they signal shifts in fortune."
+      },
+      {
+        "module_no": 5,
+        "title": "Health & Diagnosis",
+        "description": "Uses facial discoloration and skin texture to identify internal ailments, linking specific facial zones to the health of organs."
+      },
+      {
+        "module_no": 6,
+        "title": "The Three Divisions",
+        "description": "Study the Upper, Middle, and Lower zones of the face to evaluate intelligence, drive, and late-life security respectively."
+      },
+      {
+        "module_no": 7,
+        "title": "Eye & Brow Analysis",
+        "description": "Detailed examination of eye shapes and eyebrow density, which reveal an individual’s true emotional nature and their social standing."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Synthesis",
+        "description": "Integrating face reading with astrological charts for a holistic character assessment and ethical counseling in a professional setting."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "reiki-healing-grandmaster",
+    "subject_key": "reiki-healing",
+    "tier": "grandmaster",
+    "name": "Reiki Healing",
+    "order": 8,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Energy Anatomy",
+        "description": "Detailed study of the 7 Chakras and Nadis, understanding how life force flows through the human bio-field and aura."
+      },
+      {
+        "module_no": 2,
+        "title": "Level 1 & 2 Attunements",
+        "description": "Mastering the primary healing symbols—Cho Ku Rei, Sei He Ki, and Hon Sha Ze Sho Nen—to channel energy."
+      },
+      {
+        "module_no": 3,
+        "title": "Distance & Time Healing",
+        "description": "Techniques for Distance Healing across space and Time-Travel Healing to clear past traumas and future anxieties effectively."
+      },
+      {
+        "module_no": 4,
+        "title": "Reiki Master Level (3A)",
+        "description": "The transition to Mastery, introducing the Dai Ko Myo symbol to access the highest frequencies of spiritual and physical healing."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Healing Techniques",
+        "description": "Explores Psychic Surgery to remove deep energetic blockages and Aura Shielding to protect both the practitioner and the client."
+      },
+      {
+        "module_no": 6,
+        "title": "Animal & Nature Reiki",
+        "description": "Adapting healing frequencies for animals, plants, and environments, expanding the practitioner's ability to harmonize various life forms and spaces."
+      },
+      {
+        "module_no": 7,
+        "title": "Crystal Reiki Integration",
+        "description": "Combining the vibrational power of Crystals with Reiki energy to amplify healing results and balance specific planetary deficiencies."
+      },
+      {
+        "module_no": 8,
+        "title": "Clinical Practice & Ethics",
+        "description": "Guidelines for setting up a healing centre, managing professional client relationships, and maintaining high ethical standards in spiritual practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "tarot-reading-grandmaster",
+    "subject_key": "tarot-reading",
+    "tier": "grandmaster",
+    "name": "Tarot Reading",
+    "order": 9,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Esoteric Origins",
+        "description": "Explores the mystical intersections of Tarot, the Kabbalistic Tree of Life, and Astrology, revealing hidden planetary and elemental correspondences."
+      },
+      {
+        "module_no": 2,
+        "title": "Major Arcana",
+        "description": "A deep dive into archetypal psychology and the 22 life-path lessons, analysing the soul's evolution through the Fool’s Journey."
+      },
+      {
+        "module_no": 3,
+        "title": "Minor Arcana",
+        "description": "Analyses the numerical progression (1–10) and the four court cards, focusing on Elemental Dignities to interpret energy shifts."
+      },
+      {
+        "module_no": 4,
+        "title": "Advanced Spreads",
+        "description": "Mastering complex layouts like the Celtic Cross, Zodiac Spread, and Wheel of the Year for comprehensive, long-term life forecasting."
+      },
+      {
+        "module_no": 5,
+        "title": "Intuition & Mediumship",
+        "description": "Developing psychic sensitivity to connect with the \"Higher Self\", using meditation and channelling to receive messages beyond card symbols."
+      },
+      {
+        "module_no": 6,
+        "title": "Comparative Tarot",
+        "description": "Studies different decks like Rider-Waite, Thoth, and Marseille, understanding how artistic variations alter the symbolic and energetic interpretations."
+      },
+      {
+        "module_no": 7,
+        "title": "Reversals & Shadow Work",
+        "description": "Interpreting reversed cards to identify internal blockages, repressed emotions, and the \"shadow\" aspects of a querent’s current situation."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Reading",
+        "description": "Focuses on the ethics of professional practice, covering psychological boundaries, client management, and handling sensitive, high-stakes topics safely."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "nakshatra-grandmaster",
+    "subject_key": "nakshatra",
+    "tier": "grandmaster",
+    "name": "Nakshatra",
+    "order": 10,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Gana Classification",
+        "description": "Categorizes the 27 Nakshatras into Deva, Manushya, and Rakshasa Ganas, revealing fundamental temperament, spiritual nature, and social compatibility."
+      },
+      {
+        "module_no": 2,
+        "title": "Padas & Navamsha",
+        "description": "Explores the 108 quarters (Padas), teaching how these micro-divisions shape the Navamsha (D9) chart and determine a planet's true strength."
+      },
+      {
+        "module_no": 3,
+        "title": "Predictive Power",
+        "description": "Analyzes the specific results of planets residing in different stars, uncovering hidden destiny patterns that traditional sign-based astrology often misses."
+      },
+      {
+        "module_no": 4,
+        "title": "Muhurta & Compatibility",
+        "description": "Utilizes stars for Auspicious Timing (Muhurta) and Ashta-Koot matching, ensuring harmony in marriage and success in new ventures."
+      },
+      {
+        "module_no": 5,
+        "title": "Nadi Nakshatras",
+        "description": "Mastering the Navatara (9-star) system—Janma, Sampat, Vipat, etc.—to identify which transiting planets will bring wealth, danger, or success."
+      },
+      {
+        "module_no": 6,
+        "title": "Special Nakshatras",
+        "description": "Study of Abhijit, the hidden 28th star, and sensitive points like Sarpa and Gandanta for identifying life-altering karmic breakthroughs."
+      },
+      {
+        "module_no": 7,
+        "title": "Remedial Nakshatra Science",
+        "description": "Teaches holistic remedies including specific mantras, planetary deities, and the planting of sacred trees associated with each individual star."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Integration",
+        "description": "Synthesizing Nakshatra insights with Vedic and KP systems for high-precision predictions and ethical consultation in a professional practice."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "crystal-grandmaster",
+    "subject_key": "crystal",
+    "tier": "grandmaster",
+    "name": "Crystal Rudraksha",
+    "order": 11,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Sacred Geometry & Lattices",
+        "description": "Explores crystal lattices and vibration frequencies, understanding how internal atomic structures influence the energy and healing properties of gemstones."
+      },
+      {
+        "module_no": 2,
+        "title": "Botany & Rudraksha Biology",
+        "description": "Focuses on identifying 1–21 Mukhi seeds and the rare Gauri Shankar, studying the botanical traits of the _Elaeocarpus ganitrus_ ."
+      },
+      {
+        "module_no": 3,
+        "title": "Layouts & Energy Grids",
+        "description": "Teaches the art of creating energy vortexes through specific crystal grids to harmonize residential spaces and the human bio-field."
+      },
+      {
+        "module_no": 4,
+        "title": "Siddha Mala Combinations",
+        "description": "Covers the Siddha Mala—a scientific pairing of diverse Rudrakshas to balance all planets and chakras for total holistic transformation."
+      },
+      {
+        "module_no": 5,
+        "title": "Cleansing & Programming",
+        "description": "Detailing the chemical and spiritual maintenance of tools, ensuring crystals and Rudrakshas are regularly purified and programmed with specific intentions."
+      },
+      {
+        "module_no": 6,
+        "title": "Holistic Element Balancing",
+        "description": "Mastering Crystal and Rudraksha synergy to balance the five elements, prescribing specific combinations to treat physical and spiritual imbalances."
+      },
+      {
+        "module_no": 7,
+        "title": "Authentic Testing",
+        "description": "Teaches advanced lab testing methods to distinguish genuine Rudrakshas and crystals from common fakes, glass imitations, or carved wood."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Prescription",
+        "description": "Focuses on client consultation ethics, determining the right combinations based on an individual’s birth chart, goals, and current life challenges."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "palmistry-grandmaster",
+    "subject_key": "palmistry",
+    "tier": "grandmaster",
+    "name": "Palmistry",
+    "order": 12,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Chirognomy & Hand Types",
+        "description": "Analyses hand shapes, finger lengths, and thumb flexibility to decode fundamental personality traits, willpower, and an individual's natural temperament."
+      },
+      {
+        "module_no": 2,
+        "title": "Chiromancy & Primary Lines",
+        "description": "Mastering the 3 Primary lines (Life, Head, Heart) to map out physical vitality, mental capacity, and emotional life paths."
+      },
+      {
+        "module_no": 3,
+        "title": "Secondary & Minor Lines",
+        "description": "Explores the 8 Secondary lines, including the Fate, Sun, and Mercury lines, to predict career success, fame, and health."
+      },
+      {
+        "module_no": 4,
+        "title": "Mount Analysis",
+        "description": "Analyses how planetary mounts like Jupiter and Venus influence human behaviour, ambition, and the capacity for love and leadership."
+      },
+      {
+        "module_no": 5,
+        "title": "Rare Sacred Marks",
+        "description": "Interprets auspicious signs like the Fish, Trident, Lotus, and Temple, which signify unique spiritual gifts, wealth, and divine protection."
+      },
+      {
+        "module_no": 6,
+        "title": "Timing & Chronology",
+        "description": "Teaches precise techniques for timing life events by using the Life Line and Fate Line as a chronological biological clock."
+      },
+      {
+        "module_no": 7,
+        "title": "Forensic & Health Palmistry",
+        "description": "Identifies health risks and deep-seated psychological patterns through skin ridges and nail analysis, bridging palmistry with modern holistic wellness."
+      },
+      {
+        "module_no": 8,
+        "title": "Professional Consultation",
+        "description": "Focuses on the ethics of palm reading, hand-printing techniques, and integrating palmistry with astrological charts for a comprehensive client analysis."
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "slug": "rudraksha-grandmaster",
+    "subject_key": "rudraksha",
+    "tier": "grandmaster",
+    "name": "Rudraksha",
+    "order": 13,
+    "modules": [
+      {
+        "module_no": 1,
+        "title": "Advanced Fundamentals of Rudraksha",
+        "description": "Advanced Fundamentals of Rudraksha An exploration into the origin and evolution of Rudraksha alongside its detailed botanical and spiritual structures. This module covers core scriptural references from texts like the Shiva Purana and Padma Purana, global varieties, and the unique energetic properties of the beads."
+      },
+      {
+        "module_no": 2,
+        "title": "Complete Mukhi Rudraksha Research",
+        "description": "Complete Mukhi Rudraksha Research A deep-dive analysis into the 1 to 21 Mukhi classification systems. Students will study rare Rudraksha types, their corresponding spiritual powers, specific deity connections, symbolism, planetary correlations, and advanced therapeutic benefits."
+      },
+      {
+        "module_no": 3,
+        "title": "Rare & Special Rudraksha",
+        "description": "Rare & Special Rudraksha Comprehensive study of unique and collector-category beads, including Gauri Shankar, Ganesh, Trijuti, and Garbh Gauri Rudraksha. Learn how to identify, grade, and utilize these high-frequency spiritual tools."
+      },
+      {
+        "module_no": 4,
+        "title": "Scientific Testing & Certification Methods",
+        "description": "Scientific Testing & Certification Methods Advanced methodologies for authenticity testing and quality assurance. This module focuses on structural concepts like X-ray analysis, density testing, international grading standards, and understanding the formal certification process."
+      },
+      {
+        "module_no": 5,
+        "title": "Advanced Energization & Ritual Science",
+        "description": "Advanced Energization & Ritual Science A masterclass on advanced Pran Pratishtha rituals, tantra and mantra activation techniques, and special Siddhi processes. Learn the core principles of Muhurat selection (auspicious timing) and strict maintenance rituals."
+      },
+      {
+        "module_no": 6,
+        "title": "Astrology, Numerology & Chakra Integration Astrology, Numerology & Chakra Integration Advanced application frameworks for prescribing combinations based on horoscopes and numerology charts. This module covers precise chakra balancing methods, combination therapy design, and problem-specific prescription formulas.",
+        "description": ""
+      },
+      {
+        "module_no": 7,
+        "title": "Rudraksha Therapy & Case Studies",
+        "description": "Rudraksha Therapy & Case Studies Practical application of healing techniques to address stress, health issues, and energetic imbalances. Students will analyze real-world client problems, work through case studies, and master result-tracking methods."
+      },
+      {
+        "module_no": 8,
+        "title": "Research, Teaching & Professional Mastery",
+        "description": "Research, Teaching & Professional Mastery Transitioning from student to authority with guidance on research documentation, teaching methodologies, and building professional consultation systems. Learn advanced premium client handling and conclude with a final thesis project."
+      }
+    ],
+    "is_active": true
+  }
+]

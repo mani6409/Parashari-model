@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "yantra-vidya-stair",
+    "name": "Yantra Vidya",
+    "order": 1,
+    "description": "Yantra Vidya is a 6-week live masterclass by the Parashari Indian Institute exploring sacred geometry and traditional symbolic diagrams. Students learn precise drawing methods for patterns like the Sri Yantra to enhance meditation, concentration, and mindfulness. By integrating these geometric tools with mantra and astrology, practitioners can fast-track specialized careers in spiritual counseling, education, and holistic energy balancing.",
+    "is_active": true
+  },
+  {
+    "slug": "mantra-vidya-stair",
+    "name": "Mantra Vidya",
+    "order": 2,
+    "description": "A masterclass exploring the science of cosmic sound vibrations and sacred chants. Students learn phonetics, seed syllables (beej mantras), and application methods to realign individual cosmic frequency. Mastering these acoustic tools enables specialized guidance in meditative therapy, spiritual healing, and karmic remedies.",
+    "is_active": true
+  },
+  {
+    "slug": "tantra-vidya-stair",
+    "name": "Tantra Vidya",
+    "order": 3,
+    "description": "A profound study of cosmic energy execution and the practical application of spiritual rituals. It focuses on safely channeling environmental and bodily energies to accelerate consciousness elevation and clear stubborn life obstacles. Graduates gain advanced practical frameworks for deep energetic consulting and spiritual instruction.",
+    "is_active": true
+  },
+  {
+    "slug": "chakra-balancing-stair",
+    "name": "Chakra Balancing",
+    "order": 4,
+    "description": "A specialized course centered on the energetic anatomy of the human body and its vortex points. Practitioners learn diagnostic techniques to identify subtle energy blockages and apply alignment methods to restore vitality. This knowledge provides a direct path to specialized careers in holistic wellness coaching and energy healing.",
+    "is_active": true
+  },
+  {
+    "slug": "remedies-vedic-upaya-stair",
+    "name": "Remedies (Vedic Upaya)",
+    "order": 5,
+    "description": "A practical curriculum focusing on time-tested corrective measures like gemstone recommendations, charity guidelines, and ritual fasts. Students master the selection of precise structural remedies to mitigate unfavorable astrological configurations and enhance positive planetary periods. This builds deep credibility for professional predictive counselors and lifestyle consultants.",
+    "is_active": true
+  },
+  {
+    "slug": "past-life-regression-therapy-plrt-stair",
+    "name": "Past Life Regression Therapy (PLRT)",
+    "order": 6,
+    "description": "An advanced therapeutic masterclass covering timeline analysis, safe altered-state navigation, and subconscious trauma release. It equips practitioners to trace and resolve the root-cause energetic patterns behind modern behavioral or physical blockages. This unlocks elite career paths in transformative spiritual counseling and deep karmic resolution.",
+    "is_active": true
+  }
+]

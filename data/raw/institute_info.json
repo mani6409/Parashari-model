@@ -1,0 +1,53 @@
+{
+  "info_key": "about",
+  "name": "Parashari Indian Institute of Astrology & Research Centre",
+  "description": "One of India's most trusted Vedic sciences academies, offering government-recognised certification across 21 Subjects & 6 Spiritual Stairs — from Jyotish and Vastu to Reiki, Tarot and beyond. Having trained 10,000+ students across 150+ countries, the institute blends the timeless guru-shishya tradition with structured academic excellence.",
+  "stats": {
+    "students_trained": 10000,
+    "countries": 150
+  },
+  "ai_platform": {
+    "name": "AstroBharatAI",
+    "description": "India's first AI-driven Vedic astrology platform — students benefit from personalised kundali insights, smart learning tools, live expert consultations and AI-curated course paths."
+  },
+  "placement": {
+    "guaranteed": true,
+    "description": "100% Placement — Guaranteed career placement support in India's growing spiritual economy.",
+    "includes": [
+      "Job assistance",
+      "Practice setup",
+      "Mentorship"
+    ]
+  },
+  "facilities_after_course": [
+    "Recorded videos",
+    "Job Assistance",
+    "Practice Sessions",
+    "Mentorship"
+  ],
+  "contact": {
+    "address": "1/344, Near Kathauta Chauraha Road, Vinamra Khand, Gomti Nagar, Lucknow, Uttar Pradesh – 226010",
+    "email": "info@astrobharatai.com",
+    "phones": [
+      "+91 96210 51159",
+      "+91-9622609424"
+    ]
+  },
+  "accreditations": [
+    {
+      "name": "Skill India",
+      "authority": "Government of India",
+      "type": "Recognition"
+    },
+    {
+      "name": "ISO 9001:2015",
+      "authority": "ISO",
+      "type": "Certification"
+    },
+    {
+      "name": "IAF",
+      "full_form": "International Accreditation Forum",
+      "type": "Accreditation"
+    }
+  ]
+}

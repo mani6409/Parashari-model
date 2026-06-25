@@ -1,0 +1,114 @@
+[
+  {
+    "tier_key": "crash",
+    "tier_name": "Crash Course",
+    "no_of_modules": 2,
+    "pricing": {
+      "current_price": 2499,
+      "original_price": 3499,
+      "currency": "INR"
+    },
+    "duration": {
+      "live_weeks": 4,
+      "recording_weeks": 4,
+      "total_weeks": 8,
+      "display_text": "4 weeks online + 4 weeks recordings (8 weeks total)"
+    },
+    "learning_focus": "Foundations & Awareness. Introduction to Vedic mysteries, spiritual sciences & all 21 spiritual pillars. Concept of Jyotish, birth chart basics & how astrology affects daily life. Ideal for absolute beginners.",
+    "is_certified": true
+  },
+  {
+    "tier_key": "diploma",
+    "tier_name": "Diploma Course",
+    "no_of_modules": 4,
+    "pricing": {
+      "current_price": 4199,
+      "original_price": 5499,
+      "currency": "INR"
+    },
+    "duration": {
+      "live_weeks": 8,
+      "recording_weeks": 8,
+      "total_weeks": 16,
+      "display_text": "8 weeks online + 8 weeks recordings (16 weeks total)"
+    },
+    "learning_focus": "Professional Entry-Level - Core concepts across all 21 pillars with practical application. Chart reading basics, gemstone selection, basic Vastu & numerology calculations. For those seeking professional-level fundamentals.",
+    "is_certified": true
+  },
+  {
+    "tier_key": "bachelor",
+    "tier_name": "Bachelor Certification",
+    "no_of_modules": 6,
+    "pricing": {
+      "current_price": 8999,
+      "original_price": 11999,
+      "currency": "INR"
+    },
+    "duration": {
+      "live_weeks": 12,
+      "recording_weeks": 12,
+      "total_weeks": 24,
+      "display_text": "12 weeks online + 12 weeks recordings extra (24 weeks total)"
+    },
+    "learning_focus": "Career Specialist - Advanced Vedic & KP astrology, Vastu consultancy, Tarot & Reiki practitioner skills. Live case-study sessions, client consultation practice & remedy application. For career builders in spiritual sciences.",
+    "is_certified": true
+  },
+  {
+    "tier_key": "master",
+    "tier_name": "Master Course",
+    "no_of_modules": 8,
+    "pricing": {
+      "current_price": 18699,
+      "original_price": 24999,
+      "currency": "INR"
+    },
+    "duration": {
+      "live_weeks": 16,
+      "recording_weeks": 16,
+      "total_weeks": 32,
+      "display_text": "16 weeks online + 16 weeks recordings extra (32 weeks total)"
+    },
+    "learning_focus": "Expert & Teacher - Deep mastery of all 21 pillars, PLRT, Chakra Balancing & Yantra-Mantra-Tantra system. Research methodology, advanced prediction & teaching practicum. Certified to teach & consult professionally.",
+    "is_certified": true
+  },
+  {
+    "tier_key": "grandmaster",
+    "tier_name": "Grand Master Course",
+    "no_of_modules": 8,
+    "pricing": {
+      "current_price": 24999,
+      "original_price": 34999,
+      "currency": "INR"
+    },
+    "duration": {
+      "live_weeks": 24,
+      "recording_weeks": 24,
+      "total_weeks": 48,
+      "display_text": "24 weeks online + 24 weeks recordings (48 weeks total)"
+    },
+    "learning_focus": "Global Authority & Visionary - Full-spectrum mastery, business of astrology, personal brand building & global outreach. Mentorship certification, workshop design & institutional leadership. For global leaders in Vedic sciences.",
+    "is_certified": true,
+    "perks": [
+      "Includes ALL 6 Stairs FREE (total value ₹52,999, offer price ₹24,999)"
+    ]
+  },
+  {
+    "tier_key": "stair",
+    "tier_name": "6 Stair Course",
+    "no_of_modules": null,
+    "pricing": {
+      "current_price": 2999,
+      "original_price": 7999,
+      "currency": "INR",
+      "note": "each"
+    },
+    "duration": {
+      "live_weeks": 6,
+      "recording_weeks": 6,
+      "total_weeks": 12,
+      "display_text": "6 weeks online + 6 weeks recordings (12 weeks total)"
+    },
+    "learning_focus": "Global Authority & Visionary - Full-spectrum mastery of advanced Yantra, Mantra, Tantra, Chakra Balancing, and PLRT; elite positioning and high-ticket business scaling for a global clientele; alongside international curriculum design and formal master-level Mentorship Certification for leaders in Vedic sciences.",
+    "is_certified": true
+  }
+]
